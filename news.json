@@ -1,100 +1,84 @@
 {
-  "updated": "2026-11-29 20:08 JST",
-  "total": 139,
+  "updated": "2026-11-30 04:37 JST",
+  "total": 138,
   "news": [
     {
+      "title": "内閣不支持率が支持率を逆転 毎日",
+      "link": "https://news.yahoo.co.jp/pickup/6604454?source=rss",
+      "description": "",
+      "pubDate": "Sun, 29 Nov 2026 11:36:02 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
+      "title": "「米頼み」の安全保障 各国で変化",
+      "link": "https://news.yahoo.co.jp/pickup/6604455?source=rss",
+      "description": "",
+      "pubDate": "Sun, 29 Nov 2026 11:38:25 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
+      "title": "政府 国内間通信監視へ検討本格化",
+      "link": "https://news.yahoo.co.jp/pickup/6604474?source=rss",
+      "description": "",
+      "pubDate": "Sun, 29 Nov 2026 13:52:09 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
+      "title": "サーフィン中に流される 男性死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6604477?source=rss",
+      "description": "",
+      "pubDate": "Sun, 29 Nov 2026 14:20:14 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
+      "title": "ヒョウ死ぬ 同居したオスが首かみ",
+      "link": "https://news.yahoo.co.jp/pickup/6604471?source=rss",
+      "description": "",
+      "pubDate": "Sun, 29 Nov 2026 13:19:26 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
+      "title": "卵巣がん判明 結婚式はキャンセル",
+      "link": "https://news.yahoo.co.jp/pickup/6604469?source=rss",
+      "description": "",
+      "pubDate": "Sun, 29 Nov 2026 13:22:59 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
+      "title": "バスケ男子逆転勝ち W杯出場決定",
+      "link": "https://news.yahoo.co.jp/pickup/6604478?source=rss",
+      "description": "",
+      "pubDate": "Sun, 29 Nov 2026 15:03:38 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
+      "title": "バンプ 広島公演途中で中止と発表",
+      "link": "https://news.yahoo.co.jp/pickup/6604468?source=rss",
+      "description": "",
+      "pubDate": "Sun, 29 Nov 2026 13:30:12 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
+      "title": "内閣不支持率が支持率を逆転 毎日",
+      "link": "https://news.yahoo.co.jp/pickup/6604454?source=rss",
+      "description": "",
+      "pubDate": "Sun, 29 Nov 2026 11:36:02 GMT",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内"
+    },
+    {
       "title": "12月上旬 58年ぶりの記録的高温か",
       "link": "https://news.yahoo.co.jp/pickup/6604430?source=rss",
       "description": "",
       "pubDate": "Sun, 29 Nov 2026 08:15:46 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
-    },
-    {
-      "title": "SNS規制の豪 年齢確認が機能せず",
-      "link": "https://news.yahoo.co.jp/pickup/6604431?source=rss",
-      "description": "",
-      "pubDate": "Sun, 29 Nov 2026 08:30:44 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
-    },
-    {
-      "title": "鈴木宗男氏側 スナックに政治資金",
-      "link": "https://news.yahoo.co.jp/pickup/6604428?source=rss",
-      "description": "",
-      "pubDate": "Sun, 29 Nov 2026 08:03:19 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
-    },
-    {
-      "title": "2遺体 男が高校生と自宅寄ったか",
-      "link": "https://news.yahoo.co.jp/pickup/6604444?source=rss",
-      "description": "",
-      "pubDate": "Sun, 29 Nov 2026 10:23:30 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
-    },
-    {
-      "title": "男性が殴られ死亡した事件 男逮捕",
-      "link": "https://news.yahoo.co.jp/pickup/6604436?source=rss",
-      "description": "",
-      "pubDate": "Sun, 29 Nov 2026 08:41:53 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
-    },
-    {
-      "title": "32歳で失語症 再就職後も続く苦悩",
-      "link": "https://news.yahoo.co.jp/pickup/6604447?source=rss",
-      "description": "",
-      "pubDate": "Sun, 29 Nov 2026 10:56:03 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
-    },
-    {
-      "title": "阪神・石井 5500万円減で契約更改",
-      "link": "https://news.yahoo.co.jp/pickup/6604441?source=rss",
-      "description": "",
-      "pubDate": "Sun, 29 Nov 2026 09:49:08 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
-    },
-    {
-      "title": "timeleszカウコン見送り 経緯説明",
-      "link": "https://news.yahoo.co.jp/pickup/6604434?source=rss",
-      "description": "",
-      "pubDate": "Sun, 29 Nov 2026 08:49:50 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
-    },
-    {
-      "title": "12月上旬 58年ぶりの記録的高温か",
-      "link": "https://news.yahoo.co.jp/pickup/6604430?source=rss",
-      "description": "",
-      "pubDate": "Sun, 29 Nov 2026 08:15:46 GMT",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内"
-    },
-    {
-      "title": "与野党 消費減税法案巡り攻防激化",
-      "link": "https://news.yahoo.co.jp/pickup/6604426?source=rss",
-      "description": "",
-      "pubDate": "Sun, 29 Nov 2026 07:51:14 GMT",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内"
-    },
-    {
-      "title": "高市氏側 昨年企業Gから分散献金",
-      "link": "https://news.yahoo.co.jp/pickup/6604330?source=rss",
-      "description": "",
-      "pubDate": "Sat, 28 Nov 2026 12:15:29 GMT",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内"
-    },
-    {
-      "title": "金融43社 片山氏団体のパー券購入",
-      "link": "https://news.yahoo.co.jp/pickup/6604337?source=rss",
-      "description": "",
-      "pubDate": "Sat, 28 Nov 2026 13:26:57 GMT",
       "source": "Yahoo!ニュース 国内",
       "category": "国内"
     },
@@ -115,6 +99,22 @@
       "category": "国内"
     },
     {
+      "title": "政府 国内間通信監視へ検討本格化",
+      "link": "https://news.yahoo.co.jp/pickup/6604474?source=rss",
+      "description": "",
+      "pubDate": "Sun, 29 Nov 2026 13:52:09 GMT",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内"
+    },
+    {
+      "title": "検察 要配慮情報漏えい25年度61件",
+      "link": "https://news.yahoo.co.jp/pickup/6604466?source=rss",
+      "description": "",
+      "pubDate": "Sun, 29 Nov 2026 13:05:57 GMT",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内"
+    },
+    {
       "title": "当選5回で7党目 野党失敗語る議員",
       "link": "https://news.yahoo.co.jp/pickup/6604405?source=rss",
       "description": "",
@@ -129,6 +129,22 @@
       "pubDate": "Sun, 29 Nov 2026 11:04:03 GMT",
       "source": "Yahoo!ニュース 国内",
       "category": "国内"
+    },
+    {
+      "title": "「米頼み」の安全保障 各国で変化",
+      "link": "https://news.yahoo.co.jp/pickup/6604455?source=rss",
+      "description": "",
+      "pubDate": "Sun, 29 Nov 2026 11:38:25 GMT",
+      "source": "Yahoo!ニュース 国際",
+      "category": "国際"
+    },
+    {
+      "title": "スペイン総選挙 争点は住宅問題",
+      "link": "https://news.yahoo.co.jp/pickup/6604456?source=rss",
+      "description": "",
+      "pubDate": "Sun, 29 Nov 2026 11:42:38 GMT",
+      "source": "Yahoo!ニュース 国際",
+      "category": "国際"
     },
     {
       "title": "台湾統一地方選 与党が10県市確保",
@@ -163,22 +179,6 @@
       "category": "国際"
     },
     {
-      "title": "拘束記者の妻手記 露で相次ぎ報道",
-      "link": "https://news.yahoo.co.jp/pickup/6604316?source=rss",
-      "description": "",
-      "pubDate": "Sat, 28 Nov 2026 08:25:58 GMT",
-      "source": "Yahoo!ニュース 国際",
-      "category": "国際"
-    },
-    {
-      "title": "ミャンマー軍相次ぎ空爆 内戦激化",
-      "link": "https://news.yahoo.co.jp/pickup/6604369?source=rss",
-      "description": "",
-      "pubDate": "Sun, 29 Nov 2026 00:06:57 GMT",
-      "source": "Yahoo!ニュース 国際",
-      "category": "国際"
-    },
-    {
       "title": "SNS規制の豪 年齢確認が機能せず",
       "link": "https://news.yahoo.co.jp/pickup/6604431?source=rss",
       "description": "",
@@ -193,6 +193,14 @@
       "pubDate": "Sat, 28 Nov 2026 23:35:34 GMT",
       "source": "Yahoo!ニュース 国際",
       "category": "国際"
+    },
+    {
+      "title": "朝日新聞、高市首相の会見分析記事で「取材経緯や事実関係」を確認中　取材先に首相側から約1292万円",
+      "link": "https://www.j-cast.com/2026/11/29519466.html",
+      "description": "朝日新聞社は2026年11月28日、高市早苗首相が衆院解散を表明した会見を分析した1月22日配信の記事に関して、「取材の経緯や事実関係について確認しています」と広報部のXアカウントに投稿した。",
+      "pubDate": "Sun, 29 Nov 2026 20:10:00 +0900",
+      "source": "J-CASTニュース",
+      "category": "総合"
     },
     {
       "title": "大谷翔平の愛犬デコピン、イケメンと2ショットですました表情　「意外な交友関係にびっくり！」「可愛すぎるー」",
@@ -227,18 +235,18 @@
       "category": "総合"
     },
     {
-      "title": "「関係なさそうなファイルも見えている」取引先からの電話に青ざめた　わずか1分の作業で起きた設定ミスで窮地",
-      "link": "https://www.j-cast.com/2026/11/29519367.html",
-      "description": "仕事で資料をやり取りする際、クラウドストレージの共有リンクを利用する人も多いだろう。メールにファイルを添付する手間を省ける一方で、共有範囲の設定を誤ると、意図しない相手に社内資料などを見られてしまうリスクがある。",
-      "pubDate": "Sun, 29 Nov 2026 17:00:00 +0900",
-      "source": "J-CASTニュース",
-      "category": "総合"
-    },
-    {
       "title": "日本唯一？「折り紙の自動販売機」...愛媛・内子町へ、全国から人がやってくる",
       "link": "http://j-town.net/news/localnews/241949.html",
       "description": "「折り紙」を販売する自動販売機がツイッター上で話題となっている。手裏剣やカエル、紙風船などが10～50円で買える。この折り紙を2008年から1人で折り続けている女性に、話を聞いた。レパートリーは数えきれないほど愛媛県内子町… 続きは「Jタウンネット」へ",
       "pubDate": "Sun, 16 Apr 2017 11:00:00 +0900",
+      "source": "J-CASTニュース",
+      "category": "総合"
+    },
+    {
+      "title": "「関係なさそうなファイルも見えている」取引先からの電話に青ざめた　わずか1分の作業で起きた設定ミスで窮地",
+      "link": "https://www.j-cast.com/2026/11/29519367.html",
+      "description": "仕事で資料をやり取りする際、クラウドストレージの共有リンクを利用する人も多いだろう。メールにファイルを添付する手間を省ける一方で、共有範囲の設定を誤ると、意図しない相手に社内資料などを見られてしまうリスクがある。",
+      "pubDate": "Sun, 29 Nov 2026 17:00:00 +0900",
       "source": "J-CASTニュース",
       "category": "総合"
     },
@@ -267,14 +275,6 @@
       "category": "総合"
     },
     {
-      "title": "川田翔子市長「産休3か月半」の報酬は全額受け取る　民間は「ノーワーク・ノーペイ」で無給・減額もあるが",
-      "link": "https://www.j-cast.com/2026/11/29519465.html",
-      "description": "出産に伴い3か月半余りの「産休」を取得した京都府八幡市の川田翔子市長が、2026年11月28日、自身のXで、休業期間中の報酬を減額しなかった理由を説明した。",
-      "pubDate": "Sun, 29 Nov 2026 12:15:00 +0900",
-      "source": "J-CASTニュース",
-      "category": "総合"
-    },
-    {
       "title": "日本唯一？「折り紙の自動販売機」...愛媛・内子町へ、全国から人がやってくる",
       "link": "http://j-town.net/news/localnews/241949.html",
       "description": "「折り紙」を販売する自動販売機がツイッター上で話題となっている。手裏剣やカエル、紙風船などが10～50円で買える。この折り紙を2008年から1人で折り続けている女性に、話を聞いた。レパートリーは数えきれないほど愛媛県内子町… 続きは「Jタウンネット」へ",
@@ -295,14 +295,6 @@
       "link": "https://www.j-cast.com/trend/2026/11/28519459.html",
       "description": "デザイン家電などを手がけるアピックスインターナショナル（大阪市）は、「mushite（むして）」ブランドから、電気せいろ蒸し器「AMS-640」を2026年12月上旬から順次発売する。",
       "pubDate": "Sat, 28 Nov 2026 19:00:00 +0900",
-      "source": "J-CASTトレンド",
-      "category": "総合"
-    },
-    {
-      "title": "チェキ初のタッチ式モニター搭載「instax mini Evo 2」　スマホプリンターにもなる",
-      "link": "https://www.j-cast.com/trend/2026/11/28519423.html",
-      "description": "富士フイルムは、「instax \"チェキ\"」ブランドから、インスタントカメラ「instax mini Evo 2（インスタックス ミニ エヴォ ツー）」を2026年11月27日に発売。",
-      "pubDate": "Sat, 28 Nov 2026 12:00:00 +0900",
       "source": "J-CASTトレンド",
       "category": "総合"
     },
@@ -814,7 +806,7 @@
       "title": "1633回　防衛費2%のはずが財務省の策略で1.5%に？！こんな危険な時代に何してる💢",
       "link": "https://www.youtube.com/watch?v=kqvgYzR9KAA",
       "description": "",
-      "pubDate": "2026-11-27T09:03:33+00:00",
+      "pubDate": "2026-11-29T18:45:09+00:00",
       "source": "高橋洋一チャンネル",
       "category": "YouTube"
     },
@@ -910,7 +902,7 @@
       "title": "【虎ノ門ニュース】丸山穂高×柳ヶ瀬裕文 2026/11/27(金)",
       "link": "https://www.youtube.com/watch?v=HPxHJ6e6JQY",
       "description": "",
-      "pubDate": "2026-11-27T11:58:42+00:00",
+      "pubDate": "2026-11-29T19:34:34+00:00",
       "source": "虎ノ門ニュース",
       "category": "YouTube"
     },
@@ -1014,7 +1006,7 @@
       "title": "車１２台が絡み１０人が重軽傷をおった事故　防犯カメラが事故の瞬間をとらえる　静岡・清水町",
       "link": "https://www.youtube.com/watch?v=9CtZkDq6FsI",
       "description": "",
-      "pubDate": "2026-11-29T07:10:59+00:00",
+      "pubDate": "2026-11-29T12:57:24+00:00",
       "source": "静岡朝日テレビ",
       "category": "YouTube"
     },
@@ -1038,7 +1030,7 @@
       "title": "【ライブ】本日、ロサンゼルス沖でM5.0地震と100回を超える地震が発生！生放送で解説します！（2026年11月29日）",
       "link": "https://www.youtube.com/watch?v=rR-GBOQ2rmI",
       "description": "",
-      "pubDate": "2026-11-29T11:02:47+00:00",
+      "pubDate": "2026-11-29T14:12:18+00:00",
       "source": "えいしゅう博士",
       "category": "YouTube"
     },
