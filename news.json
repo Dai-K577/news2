@@ -1,148 +1,164 @@
 {
-  "updated": "2026-12-08 02:42 JST",
-  "total": 138,
+  "updated": "2026-12-08 14:50 JST",
+  "total": 139,
   "news": [
     {
+      "title": "富山交番襲撃事件 判決主文後回し",
+      "link": "https://news.yahoo.co.jp/pickup/6605477?source=rss",
+      "description": "",
+      "pubDate": "Tue, 08 Dec 2026 05:19:31 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
+      "title": "物価高倒産 初の年間1000件突破",
+      "link": "https://news.yahoo.co.jp/pickup/6605475?source=rss",
+      "description": "",
+      "pubDate": "Tue, 08 Dec 2026 04:51:49 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
+      "title": "パルクローゼット 約960万件流出",
+      "link": "https://news.yahoo.co.jp/pickup/6605476?source=rss",
+      "description": "",
+      "pubDate": "Tue, 08 Dec 2026 05:14:38 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
+      "title": "NY中国系移民殺害の罪で少年起訴",
+      "link": "https://news.yahoo.co.jp/pickup/6605459?source=rss",
+      "description": "",
+      "pubDate": "Tue, 08 Dec 2026 02:47:28 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
+      "title": "京都市バス二重価格へ 条例可決",
+      "link": "https://news.yahoo.co.jp/pickup/6605472?source=rss",
+      "description": "",
+      "pubDate": "Tue, 08 Dec 2026 04:20:41 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
+      "title": "小泉防衛相 妻の事故を会見で陳謝",
+      "link": "https://news.yahoo.co.jp/pickup/6605467?source=rss",
+      "description": "",
+      "pubDate": "Tue, 08 Dec 2026 03:21:10 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
+      "title": "実写「笑ゥせぇるすまん」放送へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605474?source=rss",
+      "description": "",
+      "pubDate": "Tue, 08 Dec 2026 04:50:05 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
+      "title": "劇場版VIVANT異例の初動 勝因は",
+      "link": "https://news.yahoo.co.jp/pickup/6605462?source=rss",
+      "description": "",
+      "pubDate": "Tue, 08 Dec 2026 05:04:33 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
+      "title": "消費減税関連法案 野党と隔たり",
+      "link": "https://news.yahoo.co.jp/pickup/6605445?source=rss",
+      "description": "",
+      "pubDate": "Tue, 08 Dec 2026 00:57:19 GMT",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内"
+    },
+    {
       "title": "2027年度の防衛費 10兆円超で調整",
       "link": "https://news.yahoo.co.jp/pickup/6605423?source=rss",
       "description": "",
       "pubDate": "Mon, 07 Dec 2026 14:05:33 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内"
+    },
+    {
+      "title": "長射程弾搭載の潜水艦 建造着手へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605446?source=rss",
+      "description": "",
+      "pubDate": "Tue, 08 Dec 2026 01:08:40 GMT",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内"
+    },
+    {
+      "title": "「私的訓練」隊員死亡 防衛相言及",
+      "link": "https://news.yahoo.co.jp/pickup/6605455?source=rss",
+      "description": "",
+      "pubDate": "Tue, 08 Dec 2026 02:26:16 GMT",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内"
+    },
+    {
+      "title": "分娩基本単価55万円の方針 厚労省",
+      "link": "https://news.yahoo.co.jp/pickup/6605431?source=rss",
+      "description": "",
+      "pubDate": "Mon, 07 Dec 2026 22:32:33 GMT",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内"
     },
     {
       "title": "中国に過剰納税 共同通信が認める",
       "link": "https://news.yahoo.co.jp/pickup/6605413?source=rss",
       "description": "",
       "pubDate": "Mon, 07 Dec 2026 13:05:14 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
-    },
-    {
-      "title": "馬喰町駅事件 男に反省の言葉なく",
-      "link": "https://news.yahoo.co.jp/pickup/6605421?source=rss",
-      "description": "",
-      "pubDate": "Mon, 07 Dec 2026 14:09:48 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
-    },
-    {
-      "title": "水量調査の大学生 川に転落し死亡",
-      "link": "https://news.yahoo.co.jp/pickup/6605424?source=rss",
-      "description": "",
-      "pubDate": "Mon, 07 Dec 2026 14:29:09 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
-    },
-    {
-      "title": "万博バスを販売のEVMJ社 破産へ",
-      "link": "https://news.yahoo.co.jp/pickup/6605422?source=rss",
-      "description": "",
-      "pubDate": "Mon, 07 Dec 2026 14:21:36 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
-    },
-    {
-      "title": "広島ついにFA獲得 転換点なるか",
-      "link": "https://news.yahoo.co.jp/pickup/6605414?source=rss",
-      "description": "",
-      "pubDate": "Mon, 07 Dec 2026 13:24:42 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
-    },
-    {
-      "title": "永尾柚乃 緊張する本田望結に助言",
-      "link": "https://news.yahoo.co.jp/pickup/6605425?source=rss",
-      "description": "",
-      "pubDate": "Mon, 07 Dec 2026 14:53:09 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
-    },
-    {
-      "title": "還暦迎えた鈴木保奈美 老いに持論",
-      "link": "https://news.yahoo.co.jp/pickup/6605418?source=rss",
-      "description": "",
-      "pubDate": "Mon, 07 Dec 2026 13:48:09 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
-    },
-    {
-      "title": "2027年度の防衛費 10兆円超で調整",
-      "link": "https://news.yahoo.co.jp/pickup/6605423?source=rss",
-      "description": "",
-      "pubDate": "Mon, 07 Dec 2026 14:05:33 GMT",
       "source": "Yahoo!ニュース 国内",
       "category": "国内"
     },
     {
-      "title": "消費減税 公明党が参院でも反対へ",
-      "link": "https://news.yahoo.co.jp/pickup/6605399?source=rss",
+      "title": "小泉防衛相 妻の事故を会見で陳謝",
+      "link": "https://news.yahoo.co.jp/pickup/6605467?source=rss",
       "description": "",
-      "pubDate": "Mon, 07 Dec 2026 11:09:58 GMT",
+      "pubDate": "Tue, 08 Dec 2026 03:21:10 GMT",
       "source": "Yahoo!ニュース 国内",
       "category": "国内"
     },
     {
-      "title": "消費減税 外為特会の剰余金活用案",
-      "link": "https://news.yahoo.co.jp/pickup/6605388?source=rss",
+      "title": "人権週間 語られない守る側の得",
+      "link": "https://news.yahoo.co.jp/pickup/6605461?source=rss",
       "description": "",
-      "pubDate": "Mon, 07 Dec 2026 09:04:17 GMT",
+      "pubDate": "Tue, 08 Dec 2026 04:38:21 GMT",
       "source": "Yahoo!ニュース 国内",
       "category": "国内"
     },
     {
-      "title": "新給付 世帯最大で年間28万円方針",
-      "link": "https://news.yahoo.co.jp/pickup/6605354?source=rss",
+      "title": "米大統領 真珠湾攻撃「忘れない」",
+      "link": "https://news.yahoo.co.jp/pickup/6605436?source=rss",
       "description": "",
-      "pubDate": "Mon, 07 Dec 2026 05:04:35 GMT",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内"
-    },
-    {
-      "title": "中国に過剰納税 共同通信が認める",
-      "link": "https://news.yahoo.co.jp/pickup/6605413?source=rss",
-      "description": "",
-      "pubDate": "Mon, 07 Dec 2026 13:05:14 GMT",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内"
-    },
-    {
-      "title": "共同通信 中国に1000万円を誤納税",
-      "link": "https://news.yahoo.co.jp/pickup/6605403?source=rss",
-      "description": "",
-      "pubDate": "Mon, 07 Dec 2026 11:40:43 GMT",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内"
-    },
-    {
-      "title": "日本の在留資格 厳格化の流れか",
-      "link": "https://news.yahoo.co.jp/pickup/6605402?source=rss",
-      "description": "",
-      "pubDate": "Mon, 07 Dec 2026 11:01:23 GMT",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内"
-    },
-    {
-      "title": "制服に「パーカー」各地で導入",
-      "link": "https://news.yahoo.co.jp/pickup/6605333?source=rss",
-      "description": "",
-      "pubDate": "Mon, 07 Dec 2026 01:27:07 GMT",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内"
-    },
-    {
-      "title": "イスラエル 新政権の樹立合意",
-      "link": "https://news.yahoo.co.jp/pickup/6605306?source=rss",
-      "description": "",
-      "pubDate": "Sun, 06 Dec 2026 21:14:17 GMT",
+      "pubDate": "Mon, 07 Dec 2026 23:08:01 GMT",
       "source": "Yahoo!ニュース 国際",
       "category": "国際"
     },
     {
-      "title": "世界の武器収益最高に 日本23%増",
-      "link": "https://news.yahoo.co.jp/pickup/6605335?source=rss",
+      "title": "ガザ豪雨 テント浸水など10万張り",
+      "link": "https://news.yahoo.co.jp/pickup/6605433?source=rss",
       "description": "",
-      "pubDate": "Mon, 07 Dec 2026 02:12:36 GMT",
+      "pubDate": "Mon, 07 Dec 2026 23:16:58 GMT",
+      "source": "Yahoo!ニュース 国際",
+      "category": "国際"
+    },
+    {
+      "title": "ICC 制裁解除の交渉へ協議団設置",
+      "link": "https://news.yahoo.co.jp/pickup/6605439?source=rss",
+      "description": "",
+      "pubDate": "Mon, 07 Dec 2026 23:52:52 GMT",
+      "source": "Yahoo!ニュース 国際",
+      "category": "国際"
+    },
+    {
+      "title": "NY中国系移民殺害の罪で少年起訴",
+      "link": "https://news.yahoo.co.jp/pickup/6605459?source=rss",
+      "description": "",
+      "pubDate": "Tue, 08 Dec 2026 02:47:28 GMT",
       "source": "Yahoo!ニュース 国際",
       "category": "国際"
     },
@@ -155,82 +171,66 @@
       "category": "国際"
     },
     {
-      "title": "馬喰町駅事件 中国が「遺憾の意」",
-      "link": "https://news.yahoo.co.jp/pickup/6605385?source=rss",
+      "title": "米誌「パワフルな女性」高市氏1位",
+      "link": "https://news.yahoo.co.jp/pickup/6605438?source=rss",
       "description": "",
-      "pubDate": "Mon, 07 Dec 2026 08:41:28 GMT",
+      "pubDate": "Mon, 07 Dec 2026 23:52:52 GMT",
       "source": "Yahoo!ニュース 国際",
       "category": "国際"
     },
     {
-      "title": "トランプ氏 FRBに大幅利下げ要求",
-      "link": "https://news.yahoo.co.jp/pickup/6605323?source=rss",
+      "title": "野球賭博 MLB元守護神に有罪評決",
+      "link": "https://news.yahoo.co.jp/pickup/6605450?source=rss",
       "description": "",
-      "pubDate": "Sun, 06 Dec 2026 23:44:26 GMT",
+      "pubDate": "Tue, 08 Dec 2026 02:28:05 GMT",
       "source": "Yahoo!ニュース 国際",
       "category": "国際"
     },
     {
-      "title": "韓国LGES工場停止 サイバー攻撃",
-      "link": "https://news.yahoo.co.jp/pickup/6605357?source=rss",
+      "title": "ロンドン中心部にバンクシー新作",
+      "link": "https://news.yahoo.co.jp/pickup/6605449?source=rss",
       "description": "",
-      "pubDate": "Mon, 07 Dec 2026 05:37:03 GMT",
+      "pubDate": "Tue, 08 Dec 2026 01:38:55 GMT",
       "source": "Yahoo!ニュース 国際",
       "category": "国際"
     },
     {
-      "title": "墜落機は別米機が誤って捕捉 米軍",
-      "link": "https://news.yahoo.co.jp/pickup/6605315?source=rss",
-      "description": "",
-      "pubDate": "Sun, 06 Dec 2026 22:53:37 GMT",
-      "source": "Yahoo!ニュース 国際",
-      "category": "国際"
-    },
-    {
-      "title": "就職難の韓国 日本企業への就職増",
-      "link": "https://news.yahoo.co.jp/pickup/6605393?source=rss",
-      "description": "",
-      "pubDate": "Mon, 07 Dec 2026 09:51:23 GMT",
-      "source": "Yahoo!ニュース 国際",
-      "category": "国際"
-    },
-    {
-      "title": "板野友美、ドット柄ミニスカ＆黒タイツで色気ダダ漏れ...神スタイル炸裂　「良すぎてヤバい」「世界一超かわいい」",
-      "link": "https://www.j-cast.com/2026/12/07519607.html",
-      "description": "元AKB48でタレントの板野友美さんが2026年12月3日、自身のインスタグラムを更新。ドット柄のミニスカと黒いショートブーツを合わせたコーデを披露した。",
-      "pubDate": "Mon, 07 Dec 2026 21:00:00 +0900",
+      "title": "北朝鮮が狙う核保有の承認、日本の立場はどうなる　トランプ大統領に大幅な譲歩の用意はあるか...専門家の見方",
+      "link": "https://www.j-cast.com/2026/12/08519644.html",
+      "description": "初の国賓として訪中した北朝鮮の金正恩総書記は習近平国家主席と会談後、中国との関係が「新たな時代に入っている」と表現した。北朝鮮側の意図は何なのか。2026年12月6日放送の「サンデーモーニング」(TBS系）は、「新たな中朝時代」の先に米トランプ大統領の存在があることを指摘した。",
+      "pubDate": "Tue, 08 Dec 2026 13:45:00 +0900",
       "source": "J-CASTニュース",
       "category": "総合"
     },
     {
-      "title": "優木まおみ、Xから「姿を消して」8か月　マレーシア生活に区切り、半年後に「日本本拠点に戻す」",
-      "link": "https://www.j-cast.com/2026/12/07519656.html",
-      "description": "俳優の優木まおみさん（46）が2026年11月6日、8か月ぶりにX（＠resizemaomi）を更新。近況をつづった。",
-      "pubDate": "Mon, 07 Dec 2026 20:30:00 +0900",
+      "title": "「河村たかしみたいな喋り方している人いない」　名古屋市長が同意、ひろゆき氏も「やっぱり、、、」",
+      "link": "https://www.j-cast.com/2026/12/08519665.html",
+      "description": "名古屋市の広沢一郎市長が2026年12月7日、東京から名古屋に移住した人が生活習慣などの違いを紹介したXの投稿に反応した。「河村たかしみたいな喋り方している人いない」などの5項目について、広沢氏は「合っていると思います」と同意。独特の名古屋弁で知られる河村たかし衆院議員（前市長）の話し方をめぐっては、実業家のひろゆき（西村博之）氏も反応した。",
+      "pubDate": "Tue, 08 Dec 2026 13:00:00 +0900",
       "source": "J-CASTニュース",
       "category": "総合"
     },
     {
-      "title": "議員秘書転身の元DeNA投手、結婚式を報告「幸せを噛み締めました」　純白ドレス姿の美人妻と2ショット",
-      "link": "https://www.j-cast.com/2026/12/07519639.html",
-      "description": "プロ野球・横浜DeNAベイスターズを2024年シーズン限りで引退し、現在は議員秘書として活躍する、三浦銀二さんが2026年12月6日、自身のインスタグラム（＠miuraginji）で、結婚式を報告した。",
-      "pubDate": "Mon, 07 Dec 2026 20:15:00 +0900",
+      "title": "登録者188万人の古参YouTuber、生配信の同接わずか9人　「今後どうしていこうかずっと悩んでる」",
+      "link": "https://www.j-cast.com/2026/12/08519663.html",
+      "description": "古参YouTuber「PDS株式会社」（PDS）さんが2026年12月4日に公式YouTubeチャンネルを更新。最近行った生配信の同時接続数（同接）が9人だったと報告した。",
+      "pubDate": "Tue, 08 Dec 2026 12:45:13 +0900",
       "source": "J-CASTニュース",
       "category": "総合"
     },
     {
-      "title": "楽天G、ダークウェブ上の会員情報販売報道に見解　情報漏えい事案との関連「確認されず」、報道機関に情報提供依頼",
-      "link": "https://www.j-cast.com/2026/12/07519658.html",
-      "description": "楽天グループは2026年12月7日、ダークウェブ上で楽天グループの会員情報だとするデータが販売されているという報道をめぐり、「当社グループの会員情報であることや、楽天証券の個人情報漏えい事案との関連性を示す事実は確認されていない」と発表した。",
-      "pubDate": "Mon, 07 Dec 2026 19:45:00 +0900",
+      "title": "中国・毛寧報道官、馬喰町駅の事件に「遺憾」　「反日教育」否定、日本語と英語で異なる発信",
+      "link": "https://www.j-cast.com/2026/12/08519662.html",
+      "description": "東京都中央区のJR馬喰町駅で中国籍の男が女子大学生をホームから線路に突き落とし、死亡させたとされる事件をめぐり、中国外務省の毛寧報道官が2026年12月7日の定例記者会見で、「中国側は遺憾の意を表します」と述べた。一方、中国で「反日教育」が行われているとの指摘は否定し、日本の一部で憎悪をあおる動きがあると批判した。",
+      "pubDate": "Tue, 08 Dec 2026 12:32:29 +0900",
       "source": "J-CASTニュース",
       "category": "総合"
     },
     {
-      "title": "「なぜ駆除したのか」クマ駆除後も前橋市に電話約230件　累計1700件超...脅迫めいた電話も",
-      "link": "https://www.j-cast.com/2026/12/07519657.html",
-      "description": "群馬県前橋市で2026年12月6日、市街地に出没したクマ1頭が緊急銃猟により駆除された。その後も、市には約230件の電話が寄せられており、多くは「なぜ駆除したのか」と抗議する内容だという。市の農政課の担当者が7日、J-CASTニュースの取材に明かした。",
-      "pubDate": "Mon, 07 Dec 2026 19:32:20 +0900",
+      "title": "現役ドラフト「宝の山」ソフトバンクからは誰が？識者が注目する未完の大型スラッガー...「出たらチームに緊張感走る」",
+      "link": "https://www.j-cast.com/2026/12/08519661.html",
+      "description": "プロ野球DeNAの元ヘッドコーチで野球解説者の高木豊氏（68）が、2026年12月6日にユーチューブを更新し、ソフトバンクの現役ドラフトについて考察し、笹川吉康外野手（24）を候補に挙げた。",
+      "pubDate": "Tue, 08 Dec 2026 12:15:00 +0900",
       "source": "J-CASTニュース",
       "category": "総合"
     },
@@ -243,34 +243,34 @@
       "category": "総合"
     },
     {
-      "title": "音喜多駿氏「謝って済むなら警察はいらない」　福岡県議会の公文書偽造、前議長の謝罪を批判",
-      "link": "https://www.j-cast.com/2026/12/07519653.html",
-      "description": "元参院議員・音喜多駿氏が2026年12月7日、自身のXで、福岡県議会の海外視察で高額な宿泊費を隠すため、県の議会事務局が公文書の偽造を繰り返していた問題に言及した。特に、蔵内勇夫前議長が出したコメントを非難した。",
-      "pubDate": "Mon, 07 Dec 2026 19:15:00 +0900",
+      "title": "国立国会図書館のデジコレが大幅拡充　プレミア本続々、高市首相の「黒歴史」発掘も？",
+      "link": "https://www.j-cast.com/2026/12/08519659.html",
+      "description": "国立国会図書館の公式Xアカウントが2026年12月4日、これまで館内限定で公開していた約52万点のデジタル化資料について、自宅などでも閲覧できるようにしたと発表した。",
+      "pubDate": "Tue, 08 Dec 2026 11:45:00 +0900",
       "source": "J-CASTニュース",
       "category": "総合"
     },
     {
-      "title": "セブン-イレブン、「ちいかわ」特典配布で謝罪　一部店舗で「販売ルールが正しく遵守されなかった」",
-      "link": "https://www.j-cast.com/2026/12/07519655.html",
-      "description": "「ちいかわ」とコンビニチェーン「セブン-イレブン」とのコラボフェアをめぐり、SNS上ではコラボを喜ぶ声が上がっている一方、対象商品を購入すると限定グッズがもらえるキャンペーンで、実施開始時刻より前に配布開始されていた、一部の人が対象商品を大量購入したことでグッズを入手できなかった、とする報告が寄せられている。運営本部のセブン-イレブン・ジャパンは、フランチャイズ加盟店に提示した販売ルールが、「一部",
-      "pubDate": "Mon, 07 Dec 2026 18:37:34 +0900",
+      "title": "「L.L.Bean」日本支社を閉鎖...キャンプブーム終わっても1兆円市場へ拡大なのに　アウトドア業界で進む淘汰",
+      "link": "https://www.j-cast.com/2026/12/08519652.html",
+      "description": "日本で30年以上にわたって親しまれてきたアメリカ発の老舗アウトドアブランド「L.L.Bean（エル・エル・ビーン）」が、2027年2月をもって日本支社を閉鎖する。",
+      "pubDate": "Tue, 08 Dec 2026 11:30:00 +0900",
       "source": "J-CASTニュース",
       "category": "総合"
     },
     {
-      "title": "へずまりゅう市議「パワハラ認定されました」　電話でのやり取りが問題視されたか...その相手は",
-      "link": "https://www.j-cast.com/2026/12/07519642.html",
-      "description": "元迷惑系YouTuberで奈良市議会議員のへずまりゅう氏が2026年12月7日、「パワハラ認定」を受けたことをXで報告した。",
-      "pubDate": "Mon, 07 Dec 2026 18:00:00 +0900",
+      "title": "人気美女YouTuber「結婚すると思ってた人と別れました」5年半交際　「全然まだ整理できてない」胸の内語る",
+      "link": "https://www.j-cast.com/2026/12/08519643.html",
+      "description": "チャンネル登録者数149万超の人気美容系YouTuber、nanakoななこさんが、2026年12月6日にYouTubeを更新。恋人と破局したことを報告した。",
+      "pubDate": "Tue, 08 Dec 2026 11:00:00 +0900",
       "source": "J-CASTニュース",
       "category": "総合"
     },
     {
-      "title": "バムは「井上尚弥から逃げていない」、9億円超ファイトマネー難色も...「井上の脇役に甘んじる必要ない」米メディア擁護",
-      "link": "https://www.j-cast.com/2026/12/07519633.html",
-      "description": "米ボクシング専門メディア「NOW BOXING」（ウェブ版）は2026年12月2日、WBAバンタム級王者、「バム」ことジェシー・ロドリゲス（米国、26）について、「井上尚弥から逃げているわけではない」と擁護した。",
-      "pubDate": "Mon, 07 Dec 2026 17:00:00 +0900",
+      "title": "美女卓球・長崎美柚、私服プラベショットに反響　「めっちゃ可愛い～」「癒されます」ユニ姿と雰囲気変わって",
+      "link": "https://www.j-cast.com/2026/12/08519608.html",
+      "description": "卓球女子の長崎美柚さんが2026年11月30日、自身のインスタグラムを更新。黒いアウターを羽織った私服ショットを披露した。",
+      "pubDate": "Tue, 08 Dec 2026 08:00:00 +0900",
       "source": "J-CASTニュース",
       "category": "総合"
     },
@@ -281,6 +281,14 @@
       "pubDate": "Sun, 16 Apr 2017 11:00:00 +0900",
       "source": "J-CAST会社ウォッチ",
       "category": "経済"
+    },
+    {
+      "title": "大人1人で移動可能な軽さを実現　「TOR マッサージソファ」",
+      "link": "https://www.j-cast.com/trend/2026/12/08519637.html",
+      "description": "健康器具などを手がけるアテックス（大阪市）は、「アテックストール」シリーズから、「TOR マッサージソファ AX-HD465」を2026年12月10日から順次発売する。",
+      "pubDate": "Tue, 08 Dec 2026 12:00:00 +0900",
+      "source": "J-CASTトレンド",
+      "category": "総合"
     },
     {
       "title": "「ウルトラマン」シリーズ60周年記念ラベル・ウイスキー　第2弾はウルトラ怪獣がテーマ",
@@ -305,6 +313,14 @@
       "pubDate": "Sun, 16 Apr 2017 11:00:00 +0900",
       "source": "J-CASTトレンド",
       "category": "総合"
+    },
+    {
+      "title": "2026年10月消費統計",
+      "link": "https://www.dir.co.jp/report/research/economics/japan/20261208_026238.html",
+      "description": "◆2026年10月の家計調査における二人以上の世帯の実質消費支出は前月比＋1.9％と2カ月ぶりに増加した。複数の需要側統計を用いて補正した世帯消費動向指数（CTIミクロ）で見ても実質消費は同＋0.3％と3カ月ぶりに増加した。また、供給側統計の1つである商業動態統計では、CPIの財指数で実質化した小売販売額は同＋1.1％だった。総じて見れば、10月の個人消費は前月から増加したと判断される。 ◆先行き",
+      "pubDate": "Tue, 08 Dec 2026 14:35:00 +0900",
+      "source": "大和総研 経済分析",
+      "category": "経済"
     },
     {
       "title": "米雇用者数は4カ月ぶりに減少",
@@ -375,14 +391,6 @@
       "link": "https://www.dir.co.jp/report/research/economics/japan/20261126_026216.html",
       "description": "◆主要先進国の長期金利は1980年代～2010年代に低下傾向を続けたが、2020年以降はインフレの加速や中央銀行による量的引き締め（QT）、財政悪化に伴い上昇に転じている。今後も日英欧におけるQTや各国政府による純利払費の増加が続くとみられ、インフレ率の上振れリスクも小さくない。主要先進国の長期金利は総じて低下しにくい状況が続きそうだ。 ◆国内金利の上昇は利子を通じて所得の分配に影響し、1％ptの",
       "pubDate": "Thu, 26 Nov 2026 14:55:00 +0900",
-      "source": "大和総研 経済分析",
-      "category": "経済"
-    },
-    {
-      "title": "主要国経済Outlook 2026年12月号（No.481）",
-      "link": "https://www.dir.co.jp/report/research/economics/outlook/20261126_026215.html",
-      "description": "◆Overview 中間選挙後の米国にどう向き合うか ◆日本経済 物価高が重しも緩やかな景気拡大は継続、米AI投資減速に警戒 ◆米国経済 「動きにくさ」がリスクに ◆欧州経済 底堅さの中での明暗 ◆中国経済 光明は中古住宅販売の回復",
-      "pubDate": "Thu, 26 Nov 2026 14:30:00 +0900",
       "source": "大和総研 経済分析",
       "category": "経済"
     },
@@ -867,10 +875,18 @@
       "category": "YouTube"
     },
     {
+      "title": "【国会で異変】須田慎一郎さんが北村晴男さんから左翼野党のとんでもない話を聞きました（虎ノ門ニュース切り抜き）",
+      "link": "https://www.youtube.com/watch?v=--S6lkvucMI",
+      "description": "",
+      "pubDate": "2026-12-08T04:50:33+00:00",
+      "source": "虎ノ門ニュース",
+      "category": "YouTube"
+    },
+    {
       "title": "【虎ノ門ニュース】終盤国会の行方,JR馬喰町駅突き落とし事件 須田慎一郎×北村晴男×石橋文登 2026/12/7(月)",
       "link": "https://www.youtube.com/watch?v=h_YxmXv2ZI0",
       "description": "",
-      "pubDate": "2026-12-07T17:36:38+00:00",
+      "pubDate": "2026-12-08T05:31:45+00:00",
       "source": "虎ノ門ニュース",
       "category": "YouTube"
     },
@@ -886,7 +902,7 @@
       "title": "【中国に非難殺到】中国人留学生によるJR馬喰町駅つきとばし殺傷事件について竹田恒泰さんと須田慎一郎さんが話してくれました（虎ノ門ニュース切り抜き）",
       "link": "https://www.youtube.com/watch?v=HtnVrwpgs1w",
       "description": "",
-      "pubDate": "2026-12-05T11:22:12+00:00",
+      "pubDate": "2026-12-06T21:06:04+00:00",
       "source": "虎ノ門ニュース",
       "category": "YouTube"
     },
@@ -934,16 +950,32 @@
       "title": "【虎ノ門ニュース】国民民主党玉木代表のネトウヨ発言に細川バレンタインが激怒 須田慎一郎×内藤ゆうや×細川バレンタイン 2026/11/30(月)",
       "link": "https://www.youtube.com/watch?v=oymvRJpFGJE",
       "description": "",
-      "pubDate": "2026-11-30T23:28:54+00:00",
+      "pubDate": "2026-12-08T03:14:03+00:00",
       "source": "虎ノ門ニュース",
       "category": "YouTube"
     },
     {
-      "title": "【入国拒否】韓国政治家を日本が入国拒否したことについて柳ヶ瀬裕文さんと丸山穂高さんが話してくれました。さらに石破元首相がトンデモ発言・・・（虎ノ門ニュースメンシプ限定動画切り抜き）",
-      "link": "https://www.youtube.com/watch?v=UUOJrjdWE-U",
+      "title": "１２月は「職場のハラスメント撲滅月間」　職場の悩みなどを相談する全国一斉の労働相談ホットライン実施中　連合静岡",
+      "link": "https://www.youtube.com/watch?v=hLFKhCwX_q4",
       "description": "",
-      "pubDate": "2026-11-30T23:30:36+00:00",
-      "source": "虎ノ門ニュース",
+      "pubDate": "2026-12-08T03:36:00+00:00",
+      "source": "静岡朝日テレビ",
+      "category": "YouTube"
+    },
+    {
+      "title": "イチゴの新たな品種「ＮＡＤＥＳＨＩＫＯ　ＤＲＯＰＳ」をお披露目　静岡・御前崎市",
+      "link": "https://www.youtube.com/watch?v=aDkqFxzKPlg",
+      "description": "",
+      "pubDate": "2026-12-08T03:13:08+00:00",
+      "source": "静岡朝日テレビ",
+      "category": "YouTube"
+    },
+    {
+      "title": "富士山の消防ヘリの救助費用は５分あたり１万１８００円　静岡県が手数料として徴収へ　５分あたり８０００円の埼玉県上回る",
+      "link": "https://www.youtube.com/watch?v=D8txGiwG2a4",
+      "description": "",
+      "pubDate": "2026-12-08T03:17:47+00:00",
+      "source": "静岡朝日テレビ",
       "category": "YouTube"
     },
     {
@@ -1003,30 +1035,6 @@
       "category": "YouTube"
     },
     {
-      "title": "「大人の虫歯」が増加傾向　子どもや若い世代では虫歯の割合は少なくなっているのに…「ちびだら習慣」が要因の一つ？",
-      "link": "https://www.youtube.com/watch?v=x8DcpnZbYyI",
-      "description": "",
-      "pubDate": "2026-12-07T10:48:42+00:00",
-      "source": "静岡朝日テレビ",
-      "category": "YouTube"
-    },
-    {
-      "title": "５期目を目指す現職に新人３人が挑む構図の三島市長選　７日からは期日前投票が始まる",
-      "link": "https://www.youtube.com/watch?v=tn2xBOwSatI",
-      "description": "",
-      "pubDate": "2026-12-07T14:45:27+00:00",
-      "source": "静岡朝日テレビ",
-      "category": "YouTube"
-    },
-    {
-      "title": "自民党静岡市議団が現職の難波市長の推薦を全会一致で決定　来年春の市長選に向け　静岡市",
-      "link": "https://www.youtube.com/watch?v=onF_G6-AvNo",
-      "description": "",
-      "pubDate": "2026-12-07T11:09:52+00:00",
-      "source": "静岡朝日テレビ",
-      "category": "YouTube"
-    },
-    {
       "title": "【ライブ】本日、大阪で地鳴りのような音の報告が相次ぎました！地震との関係は？ライブ放送でお届けします！（2026年12月6日）",
       "link": "https://www.youtube.com/watch?v=D5RyjxPVK44",
       "description": "",
@@ -1062,7 +1070,7 @@
       "title": "【朗報！】なんと大阪大学が重レアアースを回収する技術を開発！南鳥島レアアースに追い風なるか！？考察しました！",
       "link": "https://www.youtube.com/watch?v=hRLn7G0qDGE",
       "description": "",
-      "pubDate": "2026-12-04T09:07:07+00:00",
+      "pubDate": "2026-12-06T21:08:11+00:00",
       "source": "えいしゅう博士",
       "category": "YouTube"
     },
