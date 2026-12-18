@@ -1,12 +1,20 @@
 {
-  "updated": "2026-12-19 00:35 JST",
+  "updated": "2026-12-19 06:22 JST",
   "total": 139,
   "news": [
     {
       "title": "北海道三陸沖 後発巨大地震に注意",
-      "link": "https://news.yahoo.co.jp/pickup/6606750?source=rss",
+      "link": "https://news.yahoo.co.jp/pickup/6606752?source=rss",
       "description": "",
-      "pubDate": "Fri, 18 Dec 2026 15:30:04 GMT",
+      "pubDate": "Fri, 18 Dec 2026 16:21:10 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
+      "title": "1週間程度 地震への備え再確認を",
+      "link": "https://news.yahoo.co.jp/pickup/6606753?source=rss",
+      "description": "",
+      "pubDate": "Fri, 18 Dec 2026 16:01:24 GMT",
       "source": "Yahoo!ニュース 主要",
       "category": "総合"
     },
@@ -51,14 +59,6 @@
       "category": "総合"
     },
     {
-      "title": "DeNA度会 3200万円増で契約更改",
-      "link": "https://news.yahoo.co.jp/pickup/6606748?source=rss",
-      "description": "",
-      "pubDate": "Fri, 18 Dec 2026 14:10:48 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
-    },
-    {
       "title": "我が家・杉山契約解除 相方が言及",
       "link": "https://news.yahoo.co.jp/pickup/6606747?source=rss",
       "description": "",
@@ -68,9 +68,9 @@
     },
     {
       "title": "北海道三陸沖 後発巨大地震に注意",
-      "link": "https://news.yahoo.co.jp/pickup/6606750?source=rss",
+      "link": "https://news.yahoo.co.jp/pickup/6606752?source=rss",
       "description": "",
-      "pubDate": "Fri, 18 Dec 2026 15:30:04 GMT",
+      "pubDate": "Fri, 18 Dec 2026 16:21:10 GMT",
       "source": "Yahoo!ニュース 国内",
       "category": "国内"
     },
@@ -83,18 +83,18 @@
       "category": "国内"
     },
     {
-      "title": "20～21日 東京23区でも積雪か",
-      "link": "https://news.yahoo.co.jp/pickup/6606737?source=rss",
+      "title": "1週間程度 地震への備え再確認を",
+      "link": "https://news.yahoo.co.jp/pickup/6606753?source=rss",
       "description": "",
-      "pubDate": "Fri, 18 Dec 2026 12:19:02 GMT",
+      "pubDate": "Fri, 18 Dec 2026 16:01:24 GMT",
       "source": "Yahoo!ニュース 国内",
       "category": "国内"
     },
     {
-      "title": "新安保3文書 首相「国力を強化」",
-      "link": "https://news.yahoo.co.jp/pickup/6606733?source=rss",
+      "title": "20～21日 東京23区でも積雪か",
+      "link": "https://news.yahoo.co.jp/pickup/6606737?source=rss",
       "description": "",
-      "pubDate": "Fri, 18 Dec 2026 11:58:58 GMT",
+      "pubDate": "Fri, 18 Dec 2026 12:19:02 GMT",
       "source": "Yahoo!ニュース 国内",
       "category": "国内"
     },
@@ -1030,15 +1030,23 @@
       "title": "【高橋洋一✖竹田恒泰】安保3文書の閣議決定と私的訓練に異議！キケンなふたり再び？非核・原潜・防衛費を斬る！習近平氏の心の声⁉小泉大臣は辞任すべきか／社会的割引率ついに変わる！日銀利上げデータで見ると…",
       "link": "https://www.youtube.com/watch?v=gw34rML9VJ4",
       "description": "",
-      "pubDate": "2026-12-18T11:49:35+00:00",
+      "pubDate": "2026-12-18T21:05:44+00:00",
       "source": "静岡朝日テレビ",
+      "category": "YouTube"
+    },
+    {
+      "title": "【速報！】北海道のM7.4大地震後、国がこの後の地震に注意と発表！わかりやすく解説します！",
+      "link": "https://www.youtube.com/watch?v=7pI30tQaY0g",
+      "description": "",
+      "pubDate": "2026-12-18T21:04:34+00:00",
+      "source": "えいしゅう博士",
       "category": "YouTube"
     },
     {
       "title": "【ライブ】北海道でM7.2 の大地震が発生！生放送で解説します！（2026年12月18日）",
       "link": "https://www.youtube.com/watch?v=UfBE19ivdrM",
       "description": "",
-      "pubDate": "2026-12-18T14:55:29+00:00",
+      "pubDate": "2026-12-18T19:34:10+00:00",
       "source": "えいしゅう博士",
       "category": "YouTube"
     },
@@ -1046,7 +1054,7 @@
       "title": "【速報！】なんと、硫黄島で新たな噴火が発生しました！速報をお届けします！！",
       "link": "https://www.youtube.com/watch?v=Stq0p5CN_qw",
       "description": "",
-      "pubDate": "2026-12-18T15:11:44+00:00",
+      "pubDate": "2026-12-18T18:24:28+00:00",
       "source": "えいしゅう博士",
       "category": "YouTube"
     },
@@ -1103,14 +1111,6 @@
       "link": "https://www.youtube.com/watch?v=67qbUoLDFig",
       "description": "",
       "pubDate": "2026-12-14T21:54:22+00:00",
-      "source": "えいしゅう博士",
-      "category": "YouTube"
-    },
-    {
-      "title": "【ライブ】なんと48時間以内にハワイで噴火の可能性をアメリカ(USGS)が発表！わかりやすく解説します！（2026年12月11日）",
-      "link": "https://www.youtube.com/watch?v=yI6YgBeFEzk",
-      "description": "",
-      "pubDate": "2026-12-15T16:10:35+00:00",
       "source": "えいしゅう博士",
       "category": "YouTube"
     }
