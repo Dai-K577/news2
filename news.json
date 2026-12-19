@@ -1,100 +1,100 @@
 {
-  "updated": "2026-12-19 06:22 JST",
-  "total": 139,
+  "updated": "2026-12-19 11:52 JST",
+  "total": 138,
   "news": [
     {
+      "title": "後発地震情報 持ち出し品の携帯を",
+      "link": "https://news.yahoo.co.jp/pickup/6606786?source=rss",
+      "description": "",
+      "pubDate": "Sat, 19 Dec 2026 02:18:35 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
+      "title": "来年に米朝首脳会談 米大統領意欲",
+      "link": "https://news.yahoo.co.jp/pickup/6606783?source=rss",
+      "description": "",
+      "pubDate": "Sat, 19 Dec 2026 01:38:56 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
+      "title": "米当局者 安保3文書巡り「支持」",
+      "link": "https://news.yahoo.co.jp/pickup/6606763?source=rss",
+      "description": "",
+      "pubDate": "Fri, 18 Dec 2026 23:41:40 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
+      "title": "関東20-21日雪予想 23区降雪5cmか",
+      "link": "https://news.yahoo.co.jp/pickup/6606767?source=rss",
+      "description": "",
+      "pubDate": "Fri, 18 Dec 2026 23:55:58 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
+      "title": "墜落の小型機を引き揚げ 3人死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6606787?source=rss",
+      "description": "",
+      "pubDate": "Sat, 19 Dec 2026 02:34:38 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
+      "title": "NYで道路大規模陥没 老朽化課題",
+      "link": "https://news.yahoo.co.jp/pickup/6606773?source=rss",
+      "description": "",
+      "pubDate": "Sat, 19 Dec 2026 00:21:57 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
+      "title": "住宅ローン 識者「冷静な判断を」",
+      "link": "https://news.yahoo.co.jp/pickup/6606782?source=rss",
+      "description": "",
+      "pubDate": "Sat, 19 Dec 2026 01:15:25 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
+      "title": "藤原竜也がネタバレ 周囲が慌てる",
+      "link": "https://news.yahoo.co.jp/pickup/6606769?source=rss",
+      "description": "",
+      "pubDate": "Fri, 18 Dec 2026 23:59:33 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
       "title": "北海道三陸沖 後発巨大地震に注意",
       "link": "https://news.yahoo.co.jp/pickup/6606752?source=rss",
       "description": "",
       "pubDate": "Fri, 18 Dec 2026 16:21:10 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
-    },
-    {
-      "title": "1週間程度 地震への備え再確認を",
-      "link": "https://news.yahoo.co.jp/pickup/6606753?source=rss",
-      "description": "",
-      "pubDate": "Fri, 18 Dec 2026 16:01:24 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
-    },
-    {
-      "title": "北海道別海町で5強 津波心配なし",
-      "link": "https://news.yahoo.co.jp/pickup/6606743?source=rss",
-      "description": "",
-      "pubDate": "Fri, 18 Dec 2026 13:08:08 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
-    },
-    {
-      "title": "中国がけん制 新安保3文書巡り",
-      "link": "https://news.yahoo.co.jp/pickup/6606739?source=rss",
-      "description": "",
-      "pubDate": "Fri, 18 Dec 2026 12:43:40 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
-    },
-    {
-      "title": "住宅ローン軽減策を強化へ 国交相",
-      "link": "https://news.yahoo.co.jp/pickup/6606740?source=rss",
-      "description": "",
-      "pubDate": "Fri, 18 Dec 2026 12:54:25 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
-    },
-    {
-      "title": "カバヤ食品 全商品の出荷停止",
-      "link": "https://news.yahoo.co.jp/pickup/6606749?source=rss",
-      "description": "",
-      "pubDate": "Fri, 18 Dec 2026 14:13:27 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
-    },
-    {
-      "title": "ドブネズミを根絶 小笠原・平島",
-      "link": "https://news.yahoo.co.jp/pickup/6606741?source=rss",
-      "description": "",
-      "pubDate": "Fri, 18 Dec 2026 12:54:46 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
-    },
-    {
-      "title": "我が家・杉山契約解除 相方が言及",
-      "link": "https://news.yahoo.co.jp/pickup/6606747?source=rss",
-      "description": "",
-      "pubDate": "Fri, 18 Dec 2026 14:03:23 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
-    },
-    {
-      "title": "北海道三陸沖 後発巨大地震に注意",
-      "link": "https://news.yahoo.co.jp/pickup/6606752?source=rss",
-      "description": "",
-      "pubDate": "Fri, 18 Dec 2026 16:21:10 GMT",
       "source": "Yahoo!ニュース 国内",
       "category": "国内"
     },
     {
-      "title": "北海道別海町で5強 津波心配なし",
-      "link": "https://news.yahoo.co.jp/pickup/6606743?source=rss",
+      "title": "後発地震情報 持ち出し品の携帯を",
+      "link": "https://news.yahoo.co.jp/pickup/6606786?source=rss",
       "description": "",
-      "pubDate": "Fri, 18 Dec 2026 13:08:08 GMT",
+      "pubDate": "Sat, 19 Dec 2026 02:18:35 GMT",
       "source": "Yahoo!ニュース 国内",
       "category": "国内"
     },
     {
-      "title": "1週間程度 地震への備え再確認を",
-      "link": "https://news.yahoo.co.jp/pickup/6606753?source=rss",
+      "title": "関東20-21日雪予想 23区降雪5cmか",
+      "link": "https://news.yahoo.co.jp/pickup/6606767?source=rss",
       "description": "",
-      "pubDate": "Fri, 18 Dec 2026 16:01:24 GMT",
+      "pubDate": "Fri, 18 Dec 2026 23:55:58 GMT",
       "source": "Yahoo!ニュース 国内",
       "category": "国内"
     },
     {
-      "title": "20～21日 東京23区でも積雪か",
-      "link": "https://news.yahoo.co.jp/pickup/6606737?source=rss",
+      "title": "政府閣議決定 安保3文書の内容は",
+      "link": "https://news.yahoo.co.jp/pickup/6606776?source=rss",
       "description": "",
-      "pubDate": "Fri, 18 Dec 2026 12:19:02 GMT",
+      "pubDate": "Sat, 19 Dec 2026 00:59:50 GMT",
       "source": "Yahoo!ニュース 国内",
       "category": "国内"
     },
@@ -107,50 +107,66 @@
       "category": "国内"
     },
     {
-      "title": "新たな安保3文書 政府が閣議決定",
-      "link": "https://news.yahoo.co.jp/pickup/6606707?source=rss",
+      "title": "介護報酬 実質5%台に引き上げへ",
+      "link": "https://news.yahoo.co.jp/pickup/6606764?source=rss",
       "description": "",
-      "pubDate": "Fri, 18 Dec 2026 07:52:50 GMT",
+      "pubDate": "Fri, 18 Dec 2026 23:11:12 GMT",
       "source": "Yahoo!ニュース 国内",
       "category": "国内"
     },
     {
-      "title": "小沢G参院議員 自由党結成を表明",
-      "link": "https://news.yahoo.co.jp/pickup/6606721?source=rss",
+      "title": "陸尉死亡 防衛相に首相「検証を」",
+      "link": "https://news.yahoo.co.jp/pickup/6606775?source=rss",
       "description": "",
-      "pubDate": "Fri, 18 Dec 2026 09:22:04 GMT",
+      "pubDate": "Sat, 19 Dec 2026 00:54:31 GMT",
       "source": "Yahoo!ニュース 国内",
       "category": "国内"
     },
     {
-      "title": "天皇ご一家の新たな愛犬写真公開",
-      "link": "https://news.yahoo.co.jp/pickup/6606687?source=rss",
+      "title": "税収偏在 都に「見返り」で決着",
+      "link": "https://news.yahoo.co.jp/pickup/6606768?source=rss",
       "description": "",
-      "pubDate": "Fri, 18 Dec 2026 05:05:06 GMT",
+      "pubDate": "Fri, 18 Dec 2026 23:59:51 GMT",
       "source": "Yahoo!ニュース 国内",
       "category": "国内"
+    },
+    {
+      "title": "来年に米朝首脳会談 米大統領意欲",
+      "link": "https://news.yahoo.co.jp/pickup/6606783?source=rss",
+      "description": "",
+      "pubDate": "Sat, 19 Dec 2026 01:38:56 GMT",
+      "source": "Yahoo!ニュース 国際",
+      "category": "国際"
+    },
+    {
+      "title": "国連次期事務総長の年内選出断念",
+      "link": "https://news.yahoo.co.jp/pickup/6606755?source=rss",
+      "description": "",
+      "pubDate": "Fri, 18 Dec 2026 22:13:54 GMT",
+      "source": "Yahoo!ニュース 国際",
+      "category": "国際"
+    },
+    {
+      "title": "ウ元総司令官 大統領選出馬意欲か",
+      "link": "https://news.yahoo.co.jp/pickup/6606779?source=rss",
+      "description": "",
+      "pubDate": "Sat, 19 Dec 2026 01:35:13 GMT",
+      "source": "Yahoo!ニュース 国際",
+      "category": "国際"
+    },
+    {
+      "title": "米当局者 安保3文書巡り「支持」",
+      "link": "https://news.yahoo.co.jp/pickup/6606763?source=rss",
+      "description": "",
+      "pubDate": "Fri, 18 Dec 2026 23:41:40 GMT",
+      "source": "Yahoo!ニュース 国際",
+      "category": "国際"
     },
     {
       "title": "中国がけん制 新安保3文書巡り",
       "link": "https://news.yahoo.co.jp/pickup/6606739?source=rss",
       "description": "",
       "pubDate": "Fri, 18 Dec 2026 12:43:40 GMT",
-      "source": "Yahoo!ニュース 国際",
-      "category": "国際"
-    },
-    {
-      "title": "米中の「貿易休戦」延長する方針",
-      "link": "https://news.yahoo.co.jp/pickup/6606601?source=rss",
-      "description": "",
-      "pubDate": "Thu, 17 Dec 2026 10:18:38 GMT",
-      "source": "Yahoo!ニュース 国際",
-      "category": "国際"
-    },
-    {
-      "title": "米議会 圧倒的多数で拒否権を覆す",
-      "link": "https://news.yahoo.co.jp/pickup/6606629?source=rss",
-      "description": "",
-      "pubDate": "Thu, 17 Dec 2026 22:05:35 GMT",
       "source": "Yahoo!ニュース 国際",
       "category": "国際"
     },
@@ -163,36 +179,44 @@
       "category": "国際"
     },
     {
-      "title": "中国G20外交 人民日報に見る意図",
-      "link": "https://news.yahoo.co.jp/pickup/6606592?source=rss",
+      "title": "NYで道路大規模陥没 老朽化課題",
+      "link": "https://news.yahoo.co.jp/pickup/6606773?source=rss",
       "description": "",
-      "pubDate": "Thu, 17 Dec 2026 09:32:47 GMT",
+      "pubDate": "Sat, 19 Dec 2026 00:21:57 GMT",
       "source": "Yahoo!ニュース 国際",
       "category": "国際"
     },
     {
-      "title": "非公選制の貴族院廃止 英首相計画",
-      "link": "https://news.yahoo.co.jp/pickup/6606621?source=rss",
+      "title": "伊で移民船が岩礁衝突 14人死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6606778?source=rss",
       "description": "",
-      "pubDate": "Thu, 17 Dec 2026 13:49:15 GMT",
+      "pubDate": "Sat, 19 Dec 2026 01:09:26 GMT",
       "source": "Yahoo!ニュース 国際",
       "category": "国際"
     },
     {
-      "title": "米国の人口増加率 過去最低を更新",
-      "link": "https://news.yahoo.co.jp/pickup/6606636?source=rss",
-      "description": "",
-      "pubDate": "Thu, 17 Dec 2026 22:53:26 GMT",
-      "source": "Yahoo!ニュース 国際",
-      "category": "国際"
+      "title": "陸自3等陸尉の死亡事件　小泉防衛相は「辞任」を覚悟したのか...「早すぎるのでは」政権幹部の指摘も",
+      "link": "https://www.j-cast.com/2026/12/19519947.html",
+      "description": "小泉進次郎防衛相は自衛官の暴行死について、報告を受けたのは2回と説明していたが、実は3回だったと修正し、野党などから真相を隠そうとしたのではないかと追及が強まって、進退を問う声も出ている。",
+      "pubDate": "Sat, 19 Dec 2026 11:30:00 +0900",
+      "source": "J-CASTニュース",
+      "category": "総合"
     },
     {
-      "title": "ハマス襲撃の生存者 7億円当せん",
-      "link": "https://news.yahoo.co.jp/pickup/6606585?source=rss",
-      "description": "",
-      "pubDate": "Thu, 17 Dec 2026 08:30:13 GMT",
-      "source": "Yahoo!ニュース 国際",
-      "category": "国際"
+      "title": "「YouTubeで最も視聴された猫」7周年で活動を引退　「シニア期っていう節目で」「寂しいですね」もちまる日記",
+      "link": "https://www.j-cast.com/2026/12/19519911.html",
+      "description": "猫系YouTubeチャンネル「もちまる日記」が2026年12月13日に配信を行い、チャンネル7周年をもってYouTubeを引退した。",
+      "pubDate": "Sat, 19 Dec 2026 11:00:00 +0900",
+      "source": "J-CASTニュース",
+      "category": "総合"
+    },
+    {
+      "title": "マドンナ68歳、超ミニ丈×ガーターベルトで異次元の美貌　10万超いいねで話題沸騰...圧巻スタイルに世界が衝撃",
+      "link": "https://www.j-cast.com/2026/12/19519863.html",
+      "description": "歌手のマドンナさん（68）が2026年12月11日（日本時間）、自身のインスタグラムを更新し、衣装ショットを披露した。",
+      "pubDate": "Sat, 19 Dec 2026 08:00:00 +0900",
+      "source": "J-CASTニュース",
+      "category": "総合"
     },
     {
       "title": "岩隈久志、美人妻と浴衣姿で「祝・結婚24周年」ステキ家族ショット　「妻と家族、支えてくれる皆さんに感謝」",
@@ -207,6 +231,14 @@
       "link": "https://www.j-cast.com/2026/12/18519941.html",
       "description": "アイドルグループ「HKT48」元メンバーで歌手の外薗葉月（ほかぞの・はづき）さんが2026年12月15日、自身のインスタグラム（＠hazuki_hokazono）で、巨人のリチャード（砂川リチャード）選手との結婚式、披露宴の様子を紹介した。",
       "pubDate": "Fri, 18 Dec 2026 19:50:00 +0900",
+      "source": "J-CASTニュース",
+      "category": "総合"
+    },
+    {
+      "title": "日本唯一？「折り紙の自動販売機」...愛媛・内子町へ、全国から人がやってくる",
+      "link": "http://j-town.net/news/localnews/241949.html",
+      "description": "「折り紙」を販売する自動販売機がツイッター上で話題となっている。手裏剣やカエル、紙風船などが10～50円で買える。この折り紙を2008年から1人で折り続けている女性に、話を聞いた。レパートリーは数えきれないほど愛媛県内子町… 続きは「Jタウンネット」へ",
+      "pubDate": "Sun, 16 Apr 2017 11:00:00 +0900",
       "source": "J-CASTニュース",
       "category": "総合"
     },
@@ -235,42 +267,10 @@
       "category": "総合"
     },
     {
-      "title": "日本唯一？「折り紙の自動販売機」...愛媛・内子町へ、全国から人がやってくる",
-      "link": "http://j-town.net/news/localnews/241949.html",
-      "description": "「折り紙」を販売する自動販売機がツイッター上で話題となっている。手裏剣やカエル、紙風船などが10～50円で買える。この折り紙を2008年から1人で折り続けている女性に、話を聞いた。レパートリーは数えきれないほど愛媛県内子町… 続きは「Jタウンネット」へ",
-      "pubDate": "Sun, 16 Apr 2017 11:00:00 +0900",
-      "source": "J-CASTニュース",
-      "category": "総合"
-    },
-    {
       "title": "「心底気分が悪い」「人に嫌な思いさせた人間達が格闘技に」　言われ放題のBreakingDown井原良太郎が猛反発",
       "link": "https://www.j-cast.com/2026/12/18519945.html",
       "description": "アマチュアキックボクサーで「BreakingDown」の初代・第3代バンタム級王者の井原良太郎選手が2026年12月18日にXで過去の「犯罪行為」について謝罪するとともに、自身の過去をめぐる総合格闘家の平本蓮選手の批判には猛反発している。",
       "pubDate": "Fri, 18 Dec 2026 18:10:00 +0900",
-      "source": "J-CASTニュース",
-      "category": "総合"
-    },
-    {
-      "title": "井上尚弥と交渉決裂のバム、代理人は交渉でフラストレーションも...「我々は対戦を切望している」",
-      "link": "https://www.j-cast.com/2026/12/18519940.html",
-      "description": "プロボクシングの英興行大手「マッチルーム」のエディー・ハーン代表（47）が、スーパーバンタム級4団体統一王者・井上尚弥（大橋、33）陣営と行った交渉について、「フラストレーションが溜まった」との感想を漏らした。",
-      "pubDate": "Fri, 18 Dec 2026 17:40:00 +0900",
-      "source": "J-CASTニュース",
-      "category": "総合"
-    },
-    {
-      "title": "子猫の里親募集も「市長さんに飼ってほしい」　総社市長「いまは悩み中」、取材に明かした「家族会議」",
-      "link": "https://www.j-cast.com/2026/12/18519948.html",
-      "description": "岡山県総社市の片岡聡一市長が2026年12月16日にXを更新し、生後4か月の子猫を保護したと報告したうえで里親を募集している。投稿には、子猫が市長に甘える様子を収めた動画も添えられており、5000万回以上表示されるなど大きな反響を呼んでいる。",
-      "pubDate": "Fri, 18 Dec 2026 17:15:00 +0900",
-      "source": "J-CASTニュース",
-      "category": "総合"
-    },
-    {
-      "title": "ドラフト1位・織田翔希、巨人入りは「大正解」　元コーチが断言...「いきなりアメリカでは大変苦労する」",
-      "link": "https://www.j-cast.com/2026/12/18519933.html",
-      "description": "プロ野球巨人の元コーチで野球解説者のデーブ大久保氏（59）が、2026年12月17日にユーチューブを更新し、巨人に入団が決まった織田翔希投手（横浜高）の選択について、「大正解」との見解を示した。",
-      "pubDate": "Fri, 18 Dec 2026 17:00:00 +0900",
       "source": "J-CASTニュース",
       "category": "総合"
     },
@@ -295,14 +295,6 @@
       "link": "https://www.j-cast.com/trend/2026/12/18519931.html",
       "description": "キッチン家電などを手がける太知ホールディングス（東京都千代田区）は、ポップコーンメーカー「US-3939」を2027年1月に発売する。",
       "pubDate": "Fri, 18 Dec 2026 12:00:00 +0900",
-      "source": "J-CASTトレンド",
-      "category": "総合"
-    },
-    {
-      "title": "ゴディバとチロルチョコ初コラボ　「生チョコ仕立て＆「生もちきなこチョコレート」",
-      "link": "https://www.j-cast.com/trend/2026/12/17519923.html",
-      "description": "チロルチョコは、ゴディバ ジャパンと初コラボレーションしたという「チロルチョコ＜ゴディバ監修 生チョコ仕立て＞」など2商品を、2026年12月22日に全国の「ローソン」にて数量限定で発売する。",
-      "pubDate": "Thu, 17 Dec 2026 19:00:00 +0900",
       "source": "J-CASTトレンド",
       "category": "総合"
     },
@@ -795,6 +787,14 @@
       "category": "経済"
     },
     {
+      "title": "12/19LIVE！河野太郞と世界一ホワイトハッカー出演【安保三文書･自衛隊･G20･ハッキング】",
+      "link": "https://www.youtube.com/watch?v=JH0kWCnU9WA",
+      "description": "",
+      "pubDate": "2026-12-19T02:49:09+00:00",
+      "source": "高橋洋一チャンネル",
+      "category": "YouTube"
+    },
+    {
       "title": "1649回　防衛費にはZのスパイがいる！だから戦いは厳しい",
       "link": "https://www.youtube.com/watch?v=OL5sKIj50Jo",
       "description": "",
@@ -867,11 +867,11 @@
       "category": "YouTube"
     },
     {
-      "title": "1641回　【景気が悪くなっても利上げ】【戦争危機が高まっても防衛費減】高市政権に徹底抗戦する日銀と財務省",
-      "link": "https://www.youtube.com/watch?v=Ptk0y4BJBeI",
+      "title": "【自衛隊の私的訓練】小泉防衛大臣の進退と自衛隊員という存在へのマスコミ報道の無知（虎ノ門ニュース切り抜き）",
+      "link": "https://www.youtube.com/watch?v=hvMiE5Y2eFA",
       "description": "",
-      "pubDate": "2026-12-11T21:46:58+00:00",
-      "source": "高橋洋一チャンネル",
+      "pubDate": "2026-12-19T01:57:50+00:00",
+      "source": "虎ノ門ニュース",
       "category": "YouTube"
     },
     {
@@ -910,7 +910,7 @@
       "title": "【台湾有事より深刻】※緊急対談※中国経済の崩壊に加えて政治・社会が限界…習近平体制のリミットは？（須田慎一郎,柯隆,虎ノ門ニュース切り抜き）",
       "link": "https://www.youtube.com/watch?v=uyHvJnEQI-c",
       "description": "",
-      "pubDate": "2026-12-15T18:04:33+00:00",
+      "pubDate": "2026-12-17T21:29:34+00:00",
       "source": "虎ノ門ニュース",
       "category": "YouTube"
     },
@@ -943,14 +943,6 @@
       "link": "https://www.youtube.com/watch?v=9I9BUv1Qmb4",
       "description": "",
       "pubDate": "2026-12-11T21:50:38+00:00",
-      "source": "虎ノ門ニュース",
-      "category": "YouTube"
-    },
-    {
-      "title": "【国会で異変】須田慎一郎さんが北村晴男さんから左翼野党のとんでもない話を聞きました（虎ノ門ニュース切り抜き）",
-      "link": "https://www.youtube.com/watch?v=--S6lkvucMI",
-      "description": "",
-      "pubDate": "2026-12-11T01:38:38+00:00",
       "source": "虎ノ門ニュース",
       "category": "YouTube"
     },
@@ -1014,7 +1006,7 @@
       "title": "「速やかに結論を」…「社会的割引率」の見直しで高市総理が井林国交大臣に指示",
       "link": "https://www.youtube.com/watch?v=VNmjPPxGjAs",
       "description": "",
-      "pubDate": "2026-12-18T14:53:15+00:00",
+      "pubDate": "2026-12-19T01:44:51+00:00",
       "source": "静岡朝日テレビ",
       "category": "YouTube"
     },
@@ -1030,7 +1022,7 @@
       "title": "【高橋洋一✖竹田恒泰】安保3文書の閣議決定と私的訓練に異議！キケンなふたり再び？非核・原潜・防衛費を斬る！習近平氏の心の声⁉小泉大臣は辞任すべきか／社会的割引率ついに変わる！日銀利上げデータで見ると…",
       "link": "https://www.youtube.com/watch?v=gw34rML9VJ4",
       "description": "",
-      "pubDate": "2026-12-18T21:05:44+00:00",
+      "pubDate": "2026-12-19T02:33:42+00:00",
       "source": "静岡朝日テレビ",
       "category": "YouTube"
     },
@@ -1038,7 +1030,7 @@
       "title": "【速報！】北海道のM7.4大地震後、国がこの後の地震に注意と発表！わかりやすく解説します！",
       "link": "https://www.youtube.com/watch?v=7pI30tQaY0g",
       "description": "",
-      "pubDate": "2026-12-18T21:04:34+00:00",
+      "pubDate": "2026-12-18T21:27:12+00:00",
       "source": "えいしゅう博士",
       "category": "YouTube"
     },
