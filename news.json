@@ -1,100 +1,84 @@
 {
-  "updated": "2026-12-30 12:55 JST",
-  "total": 99,
+  "updated": "2026-12-30 22:16 JST",
+  "total": 79,
   "news": [
     {
+      "title": "キューバ攻撃制限 米下院採決調整",
+      "link": "https://news.yahoo.co.jp/pickup/6608215?source=rss",
+      "description": "",
+      "pubDate": "Wed, 30 Dec 2026 10:52:03 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
+      "title": "三井住友FG 印大手銀の買収発表",
+      "link": "https://news.yahoo.co.jp/pickup/6608224?source=rss",
+      "description": "",
+      "pubDate": "Wed, 30 Dec 2026 11:53:09 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
+      "title": "空き巣下見か 東京など情報相次ぐ",
+      "link": "https://news.yahoo.co.jp/pickup/6608209?source=rss",
+      "description": "",
+      "pubDate": "Wed, 30 Dec 2026 10:01:19 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
+      "title": "22日に就任の町長が死去 神奈川県",
+      "link": "https://news.yahoo.co.jp/pickup/6608233?source=rss",
+      "description": "",
+      "pubDate": "Wed, 30 Dec 2026 13:06:42 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
+      "title": "チケ転売百枚超 メールで日常一変",
+      "link": "https://news.yahoo.co.jp/pickup/6608232?source=rss",
+      "description": "",
+      "pubDate": "Wed, 30 Dec 2026 12:43:19 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
+      "title": "バド宮崎友花がV 素直に喜べない",
+      "link": "https://news.yahoo.co.jp/pickup/6608227?source=rss",
+      "description": "",
+      "pubDate": "Wed, 30 Dec 2026 12:33:19 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
+      "title": "ミセス 史上初の「レコ大」4連覇",
+      "link": "https://news.yahoo.co.jp/pickup/6608234?source=rss",
+      "description": "",
+      "pubDate": "Wed, 30 Dec 2026 12:59:43 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
+      "title": "日本レコード大賞 みんなの反応",
+      "link": "https://news.yahoo.co.jp/pickup/6608235?source=rss",
+      "description": "",
+      "pubDate": "Wed, 30 Dec 2026 13:11:58 GMT",
+      "source": "Yahoo!ニュース 主要",
+      "category": "総合"
+    },
+    {
       "title": "原発30km圏の全半壊1.4万件 能登",
       "link": "https://news.yahoo.co.jp/pickup/6608148?source=rss",
       "description": "",
       "pubDate": "Wed, 30 Dec 2026 03:01:49 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
-    },
-    {
-      "title": "スパイ同義に指定 故郷露に帰れず",
-      "link": "https://news.yahoo.co.jp/pickup/6608155?source=rss",
-      "description": "",
-      "pubDate": "Wed, 30 Dec 2026 03:47:55 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
-    },
-    {
-      "title": "都心 67年ぶり年越しに本降り雨か",
-      "link": "https://news.yahoo.co.jp/pickup/6608142?source=rss",
-      "description": "",
-      "pubDate": "Wed, 30 Dec 2026 02:03:38 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
-    },
-    {
-      "title": "「Gemini」2モデルのコード流出",
-      "link": "https://news.yahoo.co.jp/pickup/6608141?source=rss",
-      "description": "",
-      "pubDate": "Wed, 30 Dec 2026 01:53:17 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
-    },
-    {
-      "title": "ピューロランドがV字回復 背景",
-      "link": "https://news.yahoo.co.jp/pickup/6608137?source=rss",
-      "description": "",
-      "pubDate": "Wed, 30 Dec 2026 01:28:05 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
-    },
-    {
-      "title": "無料丼で生活支援 匿名10万円届く",
-      "link": "https://news.yahoo.co.jp/pickup/6608138?source=rss",
-      "description": "",
-      "pubDate": "Wed, 30 Dec 2026 01:32:21 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
-    },
-    {
-      "title": "根尾昂 密着取材に語る9年目決意",
-      "link": "https://news.yahoo.co.jp/pickup/6608151?source=rss",
-      "description": "",
-      "pubDate": "Wed, 30 Dec 2026 03:30:16 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
-    },
-    {
-      "title": "永山瑛太が退院 松本潤は命の恩人",
-      "link": "https://news.yahoo.co.jp/pickup/6608139?source=rss",
-      "description": "",
-      "pubDate": "Wed, 30 Dec 2026 01:33:44 GMT",
-      "source": "Yahoo!ニュース 主要",
-      "category": "総合"
-    },
-    {
-      "title": "原発30km圏の全半壊1.4万件 能登",
-      "link": "https://news.yahoo.co.jp/pickup/6608148?source=rss",
-      "description": "",
-      "pubDate": "Wed, 30 Dec 2026 03:01:49 GMT",
       "source": "Yahoo!ニュース 国内",
       "category": "国内"
     },
     {
-      "title": "青森県で震度4 津波の心配なし",
-      "link": "https://news.yahoo.co.jp/pickup/6608144?source=rss",
+      "title": "年明け寒波がUターン直撃か 注意",
+      "link": "https://news.yahoo.co.jp/pickup/6608191?source=rss",
       "description": "",
-      "pubDate": "Wed, 30 Dec 2026 02:18:51 GMT",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内"
-    },
-    {
-      "title": "都心 67年ぶり年越しに本降り雨か",
-      "link": "https://news.yahoo.co.jp/pickup/6608142?source=rss",
-      "description": "",
-      "pubDate": "Wed, 30 Dec 2026 02:03:38 GMT",
-      "source": "Yahoo!ニュース 国内",
-      "category": "国内"
-    },
-    {
-      "title": "江東恒死刑囚が死亡 慢性心不全",
-      "link": "https://news.yahoo.co.jp/pickup/6608048?source=rss",
-      "description": "",
-      "pubDate": "Tue, 29 Dec 2026 06:58:59 GMT",
+      "pubDate": "Wed, 30 Dec 2026 08:19:45 GMT",
       "source": "Yahoo!ニュース 国内",
       "category": "国内"
     },
@@ -123,6 +107,22 @@
       "category": "国内"
     },
     {
+      "title": "酒酔い運転の摘発 九州などで急増",
+      "link": "https://news.yahoo.co.jp/pickup/6608179?source=rss",
+      "description": "",
+      "pubDate": "Wed, 30 Dec 2026 07:09:41 GMT",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内"
+    },
+    {
+      "title": "空き巣下見か 東京など情報相次ぐ",
+      "link": "https://news.yahoo.co.jp/pickup/6608209?source=rss",
+      "description": "",
+      "pubDate": "Wed, 30 Dec 2026 10:01:19 GMT",
+      "source": "Yahoo!ニュース 国内",
+      "category": "国内"
+    },
+    {
       "title": "毎日24時間開く子ども食堂の決意",
       "link": "https://news.yahoo.co.jp/pickup/6608131?source=rss",
       "description": "",
@@ -131,10 +131,42 @@
       "category": "国内"
     },
     {
+      "title": "キューバ攻撃制限 米下院採決調整",
+      "link": "https://news.yahoo.co.jp/pickup/6608215?source=rss",
+      "description": "",
+      "pubDate": "Wed, 30 Dec 2026 10:52:03 GMT",
+      "source": "Yahoo!ニュース 国際",
+      "category": "国際"
+    },
+    {
+      "title": "米がキューバに追加攻撃警告 報道",
+      "link": "https://news.yahoo.co.jp/pickup/6608180?source=rss",
+      "description": "",
+      "pubDate": "Wed, 30 Dec 2026 07:07:17 GMT",
+      "source": "Yahoo!ニュース 国際",
+      "category": "国際"
+    },
+    {
       "title": "米国民58%キューバ攻撃反対 米紙",
       "link": "https://news.yahoo.co.jp/pickup/6608134?source=rss",
       "description": "",
       "pubDate": "Wed, 30 Dec 2026 00:53:50 GMT",
+      "source": "Yahoo!ニュース 国際",
+      "category": "国際"
+    },
+    {
+      "title": "米キューバ系住民 期待と不安の声",
+      "link": "https://news.yahoo.co.jp/pickup/6608222?source=rss",
+      "description": "",
+      "pubDate": "Wed, 30 Dec 2026 11:46:57 GMT",
+      "source": "Yahoo!ニュース 国際",
+      "category": "国際"
+    },
+    {
+      "title": "安保理で米孤立 キューバ攻撃巡り",
+      "link": "https://news.yahoo.co.jp/pickup/6608112?source=rss",
+      "description": "",
+      "pubDate": "Tue, 29 Dec 2026 22:31:07 GMT",
       "source": "Yahoo!ニュース 国際",
       "category": "国際"
     },
@@ -155,30 +187,6 @@
       "category": "国際"
     },
     {
-      "title": "安保理で米孤立 キューバ攻撃巡り",
-      "link": "https://news.yahoo.co.jp/pickup/6608112?source=rss",
-      "description": "",
-      "pubDate": "Tue, 29 Dec 2026 22:31:07 GMT",
-      "source": "Yahoo!ニュース 国際",
-      "category": "国際"
-    },
-    {
-      "title": "米のキューバ攻撃 夜間の奇襲作戦",
-      "link": "https://news.yahoo.co.jp/pickup/6608028?source=rss",
-      "description": "",
-      "pubDate": "Tue, 29 Dec 2026 03:24:49 GMT",
-      "source": "Yahoo!ニュース 国際",
-      "category": "国際"
-    },
-    {
-      "title": "露大統領 軍のミス認める異例対応",
-      "link": "https://news.yahoo.co.jp/pickup/6608087?source=rss",
-      "description": "",
-      "pubDate": "Tue, 29 Dec 2026 11:58:44 GMT",
-      "source": "Yahoo!ニュース 国際",
-      "category": "国際"
-    },
-    {
       "title": "スパイ同義に指定 故郷露に帰れず",
       "link": "https://news.yahoo.co.jp/pickup/6608155?source=rss",
       "description": "",
@@ -187,50 +195,42 @@
       "category": "国際"
     },
     {
-      "title": "ロシア クマによる死者前年比6倍",
-      "link": "https://news.yahoo.co.jp/pickup/6608103?source=rss",
-      "description": "",
-      "pubDate": "Tue, 29 Dec 2026 14:01:44 GMT",
-      "source": "Yahoo!ニュース 国際",
-      "category": "国際"
-    },
-    {
-      "title": "トラブル発覚から半年...佐藤二朗「フジテレビとの関係を修復」年末に報告　「いやマジで、ホント、すみませんでした」",
-      "link": "https://www.j-cast.com/2026/12/30520202.html",
-      "description": "俳優の佐藤二朗さんが2026年12月28日にXを更新し、「この度、フジテレビとの関係を修復し、今後も良好な関係を築いていくことに致しました」と報告した。",
-      "pubDate": "Wed, 30 Dec 2026 11:30:00 +0900",
+      "title": "市川團十郎の15歳長女、手作りケーキに大反響　「す、すごい」「え？プロなんですか？」「パティシエさんみたい」",
+      "link": "https://www.j-cast.com/2026/12/30520180.html",
+      "description": "歌舞伎役者の市川團十郎さんが2026年12月26日、自身のインスタグラムを更新。15歳長女・麗禾さん（市川ぼたん）の手作りクリスマスケーキを披露した。",
+      "pubDate": "Wed, 30 Dec 2026 19:30:00 +0900",
       "source": "J-CASTニュース",
       "category": "総合"
     },
     {
-      "title": "登録者数513万人YouTuber、11か月の休止を経て活動再開　「ずっとこの今のハッピーな時期が続けばいいな」",
-      "link": "https://www.j-cast.com/2026/12/30520039.html",
-      "description": "大食い動画などで人気を集める登録者数513万人のYouTuber・木下ゆうかさんが2026年12月20日に公式YouTubeチャンネルを約11か月ぶりに更新。活動再開とともに、双極性障害によるうつ病で活動休止していたこと、療養も兼ねて引っ越したことを告白した。",
-      "pubDate": "Wed, 30 Dec 2026 11:00:00 +0900",
+      "title": "高橋メアリージュン、ホルターネックのトップス姿で色気ダダ漏れ　「超美しい」「めちゃくちゃタイプ」",
+      "link": "https://www.j-cast.com/2026/12/30520048.html",
+      "description": "モデルで俳優の高橋メアリージュンさんが2026年12月21日、自身のインスタグラムを更新。ストライプ柄のホルターネックコーデを披露した。",
+      "pubDate": "Wed, 30 Dec 2026 19:00:00 +0900",
       "source": "J-CASTニュース",
       "category": "総合"
     },
     {
-      "title": "CROSS FM会長・堀江貴文氏、帯番組維持に疑問　「誰得ですかこれ？」",
-      "link": "https://www.j-cast.com/2026/12/30520154.html",
-      "description": "実業家の堀江貴文氏が2026年12月29日、自身が会長を務める福岡県のFMラジオ局「CROSS FM」の番組編成をめぐり、Xで持論をつづった。",
-      "pubDate": "Wed, 30 Dec 2026 09:31:48 +0900",
+      "title": "米国のキューバ攻撃に各国から非難　高市首相はまたも評価避ける...識者が疑問",
+      "link": "https://www.j-cast.com/2026/12/30520210.html",
+      "description": "米トランプ大統領のキューバ軍事攻撃に対して、ロシアや中国だけでなく、フランスや国連は国際法違反と非難し、英国は不支持を表明したが、日本の高市早苗首相はどうか。「情報収集及び邦人の安全確保に引き続き注力してまいります」とコメントしただけで、米国に対する評価は避けた。",
+      "pubDate": "Wed, 30 Dec 2026 18:30:33 +0900",
       "source": "J-CASTニュース",
       "category": "総合"
     },
     {
-      "title": "卓球・伊藤美誠、赤ニット×ジャケットの冬コーデでかわいさ限界突破　「おしゃれ」試合中と雰囲気変わって",
-      "link": "https://www.j-cast.com/2026/12/30520126.html",
-      "description": "卓球女子の伊藤美誠選手が2026年12月21日、自身のインスタグラムを更新。カーキのジャケットコーデを披露した。",
-      "pubDate": "Wed, 30 Dec 2026 08:00:00 +0900",
+      "title": "「きつねダンス」で大人気...滝谷美夢、JK制服姿に反響　「これはモテただろうに」「才色兼備！！」",
+      "link": "https://www.j-cast.com/2026/12/30520092.html",
+      "description": "プロ野球・日本ハムのチアリーディングチーム「ファイターズガール」の元メンバーで2022年の流行語にもなった「きつねダンス」で注目を集めた、タレントの滝谷美夢さんが26年12月22日、自身のインスタグラムを更新し、「母校である札幌東高校で講演会をさせていただきました！」と報告。高校時代の制服ショットも披露した。",
+      "pubDate": "Wed, 30 Dec 2026 18:00:00 +0900",
       "source": "J-CASTニュース",
       "category": "総合"
     },
     {
-      "title": "女子ゴルフの鶴岡果恋、純白ウェディングドレス姿で結婚式...「最高に美しい」　新郎はオリックスの年下イケメン選手",
-      "link": "https://www.j-cast.com/2026/12/29520177.html",
-      "description": "女子プロゴルファーの鶴岡果恋選手（27）が2026年12月25日、自身のインスタグラムを更新。夫でオリックス・バファローズの来田涼斗選手（24）とのウェディングショットを披露した。",
-      "pubDate": "Tue, 29 Dec 2026 20:00:00 +0900",
+      "title": "「なめたことしてんじゃねえ！！」年末の電車内で酔った男がブチ切れ　予想外の衝撃と痛み「何で自分がこんな目に」",
+      "link": "https://www.j-cast.com/2026/12/30519932.html",
+      "description": "忘年会などでお酒を飲む機会が増える年末。夜遅い時間帯の電車では、足元がおぼつかないほど酔った乗客を見かけることもあるだろう。本人に悪気がなくても、車内で転倒したり、周囲の乗客にぶつかったりする危険がある。",
+      "pubDate": "Wed, 30 Dec 2026 17:00:00 +0900",
       "source": "J-CASTニュース",
       "category": "総合"
     },
@@ -243,34 +243,34 @@
       "category": "総合"
     },
     {
-      "title": "美女気象予報士・穂川果音、ショーパン×透け感タイツ＆タイトなニットで美貌ダダ漏れ　「スタイル抜群」",
-      "link": "https://www.j-cast.com/2026/12/29520082.html",
-      "description": "気象予報士でタレントの穂川果音さんが2026年12月21日、自身のインスタグラムを更新。クリスマスコーデを披露した。",
-      "pubDate": "Tue, 29 Dec 2026 19:45:00 +0900",
+      "title": "今森茉耶、「飲みすぎて転落事故」報道に反論　「ほんとヘイトを集める書き方をするよね」",
+      "link": "https://www.j-cast.com/2026/12/30520208.html",
+      "description": "元女優で現在はインフルエンサーとして活動している今森茉耶さんが2026年12月29日にXを更新。お酒の飲み過ぎで転倒事故に遭ったという報道を否定した。",
+      "pubDate": "Wed, 30 Dec 2026 15:30:00 +0900",
       "source": "J-CASTニュース",
       "category": "総合"
     },
     {
-      "title": "保護猫で話題の総社市長、自身の名前使った仮想通貨の寄付に注意喚起　「募っておりません」",
-      "link": "https://www.j-cast.com/2026/12/29520203.html",
-      "description": "保護猫「総くん」との動画で話題の岡山県総社市・片岡聡一市長が2026年12月26日にXとインスタグラムを更新し、自身の名前を使った仮想通貨の寄付に注意喚起した。市長も後援会も、こうした寄付を募っていないとしている。",
-      "pubDate": "Tue, 29 Dec 2026 19:30:00 +0900",
+      "title": "ふるさと納税で市税3億円流出　交野市長の「カニや肉」めぐる持論に賛否",
+      "link": "https://www.j-cast.com/2026/12/30520209.html",
+      "description": "大阪府交野市の山本景市長が2026年12月29日、Xで「ふるさと納税」による市税の流出について持論をつづり、波紋を広げている。",
+      "pubDate": "Wed, 30 Dec 2026 15:00:00 +0900",
       "source": "J-CASTニュース",
       "category": "総合"
     },
     {
-      "title": "1893万円有馬記念で的中の人気YouTuber、10月に予想の「未来人馬券」事前公開に波紋　「ここまで大きな影響が出るとは」",
-      "link": "https://www.j-cast.com/2026/12/29520103.html",
-      "description": "YouTuberのデカキンさんが2026年12月29日、27日に行われた競馬の有馬記念（G1）で的中させた「未来人馬券」について、Xで改めて説明した。",
-      "pubDate": "Tue, 29 Dec 2026 19:00:00 +0900",
+      "title": "関文科相更迭と引き換えに定数削減？　立憲国対委員長「そのような裏取引は一切ありません」",
+      "link": "https://www.j-cast.com/2026/12/30520207.html",
+      "description": "立憲民主党の斎藤嘉隆参院議員が2026年12月29日にXを更新。高市早苗首相が野党と裏取引をし、関芳弘文科相の更迭と引き換えに定数削減法案を成立させたとする報道を否定した。",
+      "pubDate": "Wed, 30 Dec 2026 14:30:00 +0900",
       "source": "J-CASTニュース",
       "category": "総合"
     },
     {
-      "title": "中道クラファン1億円「国庫納付」報道に「誤報です」のワケ　前代表も「国庫返納の仕組みはありません」",
-      "link": "https://www.j-cast.com/2026/12/29520201.html",
-      "description": "中道改革連合の渡辺創前代表が2026年12月29日にXを更新し、同党のクラウドファンディング（CF）で集まった1億円超の寄付金について、国庫に返納するものではないと説明した。",
-      "pubDate": "Tue, 29 Dec 2026 18:15:00 +0900",
+      "title": "LUUP、再び火消し図るも批判やまず　事故対応見直しの声明にもコミュニティノート",
+      "link": "https://www.j-cast.com/2026/12/30520206.html",
+      "description": "電動キックボードなどのシェアリングサービス「LUUP」を運営するLuupが2026年12月29日、公式Xアカウントを通じて「事故の被害に遭われた方への対応の見直しについて」と題した声明を発表した。これまでの対応が不十分だったとして謝罪し、被害者からの相談を受け付ける窓口を設けたと報告している。",
+      "pubDate": "Wed, 30 Dec 2026 14:00:00 +0900",
       "source": "J-CASTニュース",
       "category": "総合"
     },
@@ -315,484 +315,324 @@
       "category": "総合"
     },
     {
-      "title": "コスト高がもたらす食料価格の上昇",
-      "link": "https://www.dir.co.jp/report/research/economics/japan/20261228_026293.html",
-      "description": "◆米類の価格下落や公立小学校の給食無償化などを背景として、足元の食料価格の伸び率は縮小している。しかし、米類及び学校給食を除く食料価格は前年比＋3％を超える伸びが続いていることなどから、米類や学校給食の指数下落が一巡すれば、食料価格の上昇率は同＋2％を上回って高止まりするリスクがある。 ◆食料価格の上昇要因としては、農作物の輸入価格上昇による原材料高、原油価格の高騰による包装材価格や輸送費の上昇、",
-      "pubDate": "Mon, 28 Dec 2026 16:05:00 +0900",
-      "source": "大和総研 経済分析",
-      "category": "経済"
+      "title": "1657回　特別会計を縦断爆撃！これが埋蔵金の正体",
+      "link": "https://www.youtube.com/watch?v=PrxUMrUTm3c",
+      "description": "",
+      "pubDate": "2026-12-30T10:33:04+00:00",
+      "source": "高橋洋一チャンネル",
+      "category": "YouTube"
     },
     {
-      "title": "2026年11月鉱工業生産",
-      "link": "https://www.dir.co.jp/report/research/economics/japan/20261228_026292.html",
-      "description": "◆2026年11月の生産指数は前月比＋0.2％と、コンセンサス（同＋1.2％、Bloomberg調査）を下回ったものの、2カ月ぶりに小幅に上昇した。内訳を見ると、生産用機械工業では半導体製造装置など、輸送機械工業（除．自動車工業）では航空機用発動機部品などが増産となり、生産全体を下支えした。経済産業省は基調判断を「一進一退」に据え置いた。 ◆先行きの生産指数は振れを伴いつつも緩やかに上昇すると見込",
-      "pubDate": "Mon, 28 Dec 2026 15:15:00 +0900",
-      "source": "大和総研 経済分析",
-      "category": "経済"
+      "title": "1656回　米国キューバ攻撃！中国の反応で台湾情勢が読める",
+      "link": "https://www.youtube.com/watch?v=2qC2PGyMN_s",
+      "description": "",
+      "pubDate": "2026-12-30T11:32:35+00:00",
+      "source": "高橋洋一チャンネル",
+      "category": "YouTube"
     },
     {
-      "title": "主要国経済Outlook 2027年1月号（No.482）",
-      "link": "https://www.dir.co.jp/report/research/economics/outlook/20261225_026291.html",
-      "description": "◆Overview 防衛費の増加がもたらす経済へのインパクト ◆2027年の日本経済 景気拡大・成長力強化と物価・金利の安定の両立が問われる一年に ◆2027年の米国経済 景気は減速も物価を安定させ、持続可能な成長を目指す1年 ◆2027年の欧州経済 財政効果の波及に期待、高インフレは収束へ ◆2027年の中国経済 不動産不況からの短期的脱却と綱紀粛正による景気への影響に注目",
-      "pubDate": "Fri, 25 Dec 2026 17:45:00 +0900",
-      "source": "大和総研 経済分析",
-      "category": "経済"
+      "title": "1655回　財務省との戦いはこれからだ！安保三文書と社会的割引率の評価",
+      "link": "https://www.youtube.com/watch?v=UJUiTq8mC00",
+      "description": "",
+      "pubDate": "2026-12-29T21:33:17+00:00",
+      "source": "高橋洋一チャンネル",
+      "category": "YouTube"
     },
     {
-      "title": "英国のGDPは日本を逆転するのか？",
-      "link": "https://www.dir.co.jp/report/research/economics/europe/20261225_026284.html",
-      "description": "◆国際通貨基金（IMF）の2026年10月の世界経済見通しによると、2027年には英国のドル建て名目GDPが日本を上回る見込みだ。 ◆日英の名目GDPの差は、2021年時点では約220兆円あったが、2026年には約10兆円まで縮小したとみられる。5年間での縮小幅は約210兆円で、そのうち約174兆円が為替要因によるものと試算される。 ◆実際に日英の名目GDPが逆転するか否かは、今後の為替動向に大き",
-      "pubDate": "Fri, 25 Dec 2026 15:45:00 +0900",
-      "source": "大和総研 経済分析",
-      "category": "経済"
+      "title": "12/26LIVE！年内最後！テレビのウラ話【コバホーク＆チームみらい出演】",
+      "link": "https://www.youtube.com/watch?v=oEy7DrwoKO4",
+      "description": "",
+      "pubDate": "2026-12-27T06:00:14+00:00",
+      "source": "高橋洋一チャンネル",
+      "category": "YouTube"
     },
     {
-      "title": "2026年11月雇用統計",
-      "link": "https://www.dir.co.jp/report/research/economics/japan/20261225_026286.html",
-      "description": "◆2026年11月の完全失業率（季節調整値）は2.5％と前月から0.1％pt上昇した。失業者数は2カ月連続で増加（前月差＋7万人）した。ただし、求職理由別に見ると「新たに求職」と「自発的な離職」の増加が大きく、「勤め先や事業の都合による離職」は小幅に減少しており、内容としては必ずしも悪くない。就業者数は4カ月ぶりに減少（同▲18万人）したが、均して見れば増加傾向が続いている。 ◆2026年11月の",
-      "pubDate": "Fri, 25 Dec 2026 15:15:00 +0900",
-      "source": "大和総研 経済分析",
-      "category": "経済"
+      "title": "1654回　減税で経済成長はギャンブル？勝利確率8割なんですけど",
+      "link": "https://www.youtube.com/watch?v=E3USP_fE16g",
+      "description": "",
+      "pubDate": "2026-12-28T21:28:27+00:00",
+      "source": "高橋洋一チャンネル",
+      "category": "YouTube"
     },
     {
-      "title": "防衛費の増加がもたらす経済へのインパクト",
-      "link": "https://www.dir.co.jp/report/research/economics/outlook/20261225_026283.html",
-      "description": "高市早苗首相は2026年12月11日、2027～31年度の5年間の防衛費（防衛力整備計画対象経費）を66.3兆円程度とする方針を表明した。2031年度の防衛費は13.5兆円程度、関連経費を含む安全保障関連費は20兆円程度となり、基準となる2026年度の名目GDPの3％相当に達する見通しだ。防衛関連の支出を増やしているのは欧州も同様で、EU安全保障研究所によると、EU加盟国の防衛支出は2022～25",
-      "pubDate": "Fri, 25 Dec 2026 14:25:00 +0900",
-      "source": "大和総研 経済分析",
-      "category": "経済"
+      "title": "1653回　三井住友がやられた！OSなのか？アプリなのか？私の対処法",
+      "link": "https://www.youtube.com/watch?v=U4k--puCD6k",
+      "description": "",
+      "pubDate": "2026-12-26T09:41:18+00:00",
+      "source": "高橋洋一チャンネル",
+      "category": "YouTube"
     },
     {
-      "title": "2027年の日本経済見通し",
-      "link": "https://www.dir.co.jp/report/research/economics/outlook/20261224_026282.html",
-      "description": "◆2027年の実質GDP成長率は前年比＋0.7％と、2026年（同＋1.1％の実績見込み）から減速するものの、緩やかな景気拡大が続くと予想する。個人消費は高水準の賃上げなどによる実質所得の改善を背景に、緩やかな増加が続くだろう。設備投資も良好な企業収益や人手不足への対応、AI関連需要の拡大などに支えられ、増加基調を維持するとみられる。ただし、物価高や金利上昇が家計や企業の負担となり、内需の回復を抑",
-      "pubDate": "Thu, 24 Dec 2026 18:05:00 +0900",
-      "source": "大和総研 経済分析",
-      "category": "経済"
+      "title": "1652回　【自衛隊問題】小泉大臣の責任は？",
+      "link": "https://www.youtube.com/watch?v=M-MhNRD7J_8",
+      "description": "",
+      "pubDate": "2026-12-26T21:19:37+00:00",
+      "source": "高橋洋一チャンネル",
+      "category": "YouTube"
     },
     {
-      "title": "2027年の欧州経済見通し",
-      "link": "https://www.dir.co.jp/report/research/economics/europe/20261224_026281.html",
-      "description": "◆2027年のユーロ圏の実質GDP成長率は前年比＋1.2％と予想し、2026年（大和総研による見込み）の同＋1.1％からわずかに加速する見通しである。2026年のユーロ圏経済を下支えしたインフラ投資、防衛関連を中心とした財政支出は、2027年も景気拡大を下支えする要因になると見込まれる。加えて、財政を起点とした製造業の景況感の改善により、民間の設備投資も増加ペースの加速が見込まれる。 ◆2026年",
-      "pubDate": "Thu, 24 Dec 2026 17:35:00 +0900",
-      "source": "大和総研 経済分析",
-      "category": "経済"
+      "title": "1651回　定数削減そりゃそうだろ！こんな野党要らない【再UP】",
+      "link": "https://www.youtube.com/watch?v=8naHeMGaHk8",
+      "description": "",
+      "pubDate": "2026-12-26T09:42:30+00:00",
+      "source": "高橋洋一チャンネル",
+      "category": "YouTube"
     },
     {
-      "title": "2027年の米国経済見通し",
-      "link": "https://www.dir.co.jp/report/research/economics/usa/20261224_026280.html",
-      "description": "◆2026年の米国経済を取り巻く環境は、2月末に始まった米イラン戦争でホルムズ海峡が事実上封鎖され、エネルギー価格が上昇したことで大きく変わった。CPIは大幅に上昇し、FRBは9月に利上げへと転換した。それでも、米国経済はAI関連投資の加速や高所得層の消費に支えられ、2026年通年の実質GDPは前年比＋2.5％と堅調なペースが見込まれる。もっとも、低中所得層の消費やAI以外の投資は力強さを欠き、良",
-      "pubDate": "Thu, 24 Dec 2026 17:15:00 +0900",
-      "source": "大和総研 経済分析",
-      "category": "経済"
+      "title": "1650回　楽天証券集団訴訟　実は支援していたのは「みずほ」共倒れか？",
+      "link": "https://www.youtube.com/watch?v=TZOrNpB7qZY",
+      "description": "",
+      "pubDate": "2026-12-24T21:32:31+00:00",
+      "source": "高橋洋一チャンネル",
+      "category": "YouTube"
     },
     {
-      "title": "ニューヨーク州でも株主提案制度の法制化を提案",
-      "link": "https://www.dir.co.jp/report/research/economics/usa/20261224_026279.html",
-      "description": "◆2026年12月18日、ニューヨーク州会計監査官のディナポリ（DiNapoli）氏は、米国証券取引委員会（SEC）による株主提案規則Rule 14a-8の廃止提案に備え、株主提案権を州法で保障する法案を公表した。Rule 14a-8の廃止に備えた制度案だが、同規則の廃止を施行条件としておらず、法案が成立すれば、同規則の存廃にかかわらず施行される可能性がある。 ◆適用対象はニューヨーク州会社法に基",
-      "pubDate": "Thu, 24 Dec 2026 16:45:00 +0900",
-      "source": "大和総研 経済分析",
-      "category": "経済"
+      "title": "12/19LIVE！河野太郞と世界一ホワイトハッカー出演【安保三文書･自衛隊･G20･ハッキング】",
+      "link": "https://www.youtube.com/watch?v=JH0kWCnU9WA",
+      "description": "",
+      "pubDate": "2026-12-22T22:13:15+00:00",
+      "source": "高橋洋一チャンネル",
+      "category": "YouTube"
     },
     {
-      "title": "事業者向け貸付けに係る貸金業の規制に関する検討",
-      "link": "https://www.dir.co.jp/report/research/capital-mkt/asset/20261229_026294.html",
-      "description": "◆2026年12月15日、金融庁金融審議会「成長企業への資金供給の在り方等に関するワーキング・グループ」が報告を取りまとめ、公表した。大型M&A等に取り組む成長企業の資金需要を念頭に、資金供給主体の多様化を図る観点から、借り手の属性や貸付けの態様にかかわらず一律に規制を課している貸金業法等について、事業者向け貸付け等に係る規制の柔構造化が提言されている。 ◆柔構造化の柱は、大企業等向け貸付けのみを",
-      "pubDate": "Tue, 29 Dec 2026 09:25:00 +0900",
-      "source": "大和総研 金融資本市場",
-      "category": "経済"
+      "title": "【米国で緊迫】キューバ攻撃の真相！中国戦略で異変・・・トランプ大統領は？ 年末特別対談2026 伊藤貫 × 武田邦彦 （虎ノ門ニュース）",
+      "link": "https://www.youtube.com/watch?v=gMaVmEefKNc",
+      "description": "",
+      "pubDate": "2026-12-30T12:46:08+00:00",
+      "source": "虎ノ門ニュース",
+      "category": "YouTube"
     },
     {
-      "title": "地域金融機関でも動き出すトークン化預金",
-      "link": "https://www.dir.co.jp/report/research/capital-mkt/it/20261224_026277.html",
-      "description": "◆2026年の金融市場では、「オンチェーン化・トークン化」がキーワードの一つであった。証券のトークン化の進展と併せて、ブロックチェーン上で利用できる決済手段の重要性が高まっている。各国の銀行は、預金としての性質を保ちながらブロックチェーン上での決済に使える「トークン化預金」の開発を進めている。普及に向けた日米共通の課題は、銀行間の最終決済の仕組みづくりである。 ◆各行独自の取り組みが先行した米国と",
-      "pubDate": "Thu, 24 Dec 2026 15:40:00 +0900",
-      "source": "大和総研 金融資本市場",
-      "category": "経済"
+      "title": "【年末特別対談2026】須田慎一郎×髙橋洋一 , 虎ノ門ニュース",
+      "link": "https://www.youtube.com/watch?v=bP9A8WJFWAg",
+      "description": "",
+      "pubDate": "2026-12-30T08:17:07+00:00",
+      "source": "虎ノ門ニュース",
+      "category": "YouTube"
     },
     {
-      "title": "気候変動への適応を支えるファイナンス",
-      "link": "https://www.dir.co.jp/report/research/capital-mkt/esg/20261223_026274.html",
-      "description": "◆気候変動に伴う物理的リスクが高まる中、温室効果ガスの排出削減などによる「緩和」に加え、自然災害による被害の軽減や事業継続を図る「適応」の重要性が一層増している。適応に必要な資金が拡大する一方、実際の資金供給は十分に追いついていない。 ◆適応投資は、将来の被害回避という便益を金銭的に評価しにくいことに加え、事業の性質によっては、社会全体で大きな経済的便益が見込まれても、投資主体の収益に結び付くとは",
-      "pubDate": "Wed, 23 Dec 2026 14:40:00 +0900",
-      "source": "大和総研 金融資本市場",
-      "category": "経済"
+      "title": "【令和9年元旦SP 虎ノ門ニュース】 竹田恒泰×武田邦彦×北村晴男×須田慎一郎 2027/1/1(金)",
+      "link": "https://www.youtube.com/watch?v=5q4K2Unktn0",
+      "description": "",
+      "pubDate": "2026-12-30T06:16:07+00:00",
+      "source": "虎ノ門ニュース",
+      "category": "YouTube"
     },
     {
-      "title": "災害激甚化時代に必要なレジリエンス投資",
-      "link": "https://www.dir.co.jp/report/research/capital-mkt/esg/20261223_026273.html",
-      "description": "◆気候変動に伴う自然災害の頻発・激甚化が進む一方、温室効果ガス排出削減をめぐる国際協調は混迷を深めている。企業や投資家には、気候変動の緩和に加え、避けられない災害リスクに備えるレジリエンス投資の重要性が一段と高まっている。 ◆レジリエンス投資は、国内外の調査や実証研究で高い投資効果が示されているものの、実際の投資額は社会的に必要とされる水準を大きく下回っている。その背景には、①高い割引率と短い評価",
-      "pubDate": "Wed, 23 Dec 2026 14:20:00 +0900",
-      "source": "大和総研 金融資本市場",
-      "category": "経済"
+      "title": "【被害拡大か！狙われる銀行系アプリ】髙橋洋一さんと山田敏弘さんが三井住友銀行の不正出金事件と今後の被害拡大について話してくれました（虎ノ門ニュース）",
+      "link": "https://www.youtube.com/watch?v=HF2MIltHA_Q",
+      "description": "",
+      "pubDate": "2026-12-28T11:50:13+00:00",
+      "source": "虎ノ門ニュース",
+      "category": "YouTube"
     },
     {
-      "title": "認知機能測定AI、金融実装の成否を分ける規制対応",
-      "link": "https://www.dir.co.jp/report/research/capital-mkt/it/20261223_026271.html",
-      "description": "◆高齢化に伴い認知症や軽度認知障害（MCI）の人が増える中、取引記録や会話記録等から顧客の認知機能を測定するAIの開発が進んでいる。本稿では、金融機関への導入に向けた課題を規制面から整理する。 ◆主な課題は、適合性の原則、個人情報保護法、医療関連規制の三つである。金融機関は、測定結果だけで取引の可否を決めるべきではなく、診断に当たる伝え方も避ける必要がある。法令上の義務ではないが、測定結果の取得・",
-      "pubDate": "Wed, 23 Dec 2026 11:35:00 +0900",
-      "source": "大和総研 金融資本市場",
-      "category": "経済"
+      "title": "【常態化した暗黙のルール】集団リンチ事件が「自衛隊の私的訓練」になった理由に迫る , 須田慎一郎×髙橋洋一（虎ノ門ニュース切り抜き）",
+      "link": "https://www.youtube.com/watch?v=f9h13HFh8VI",
+      "description": "",
+      "pubDate": "2026-12-27T06:53:25+00:00",
+      "source": "虎ノ門ニュース",
+      "category": "YouTube"
     },
     {
-      "title": "早期事業再生法と金融機関による事業者支援",
-      "link": "https://www.dir.co.jp/report/research/capital-mkt/securities/20261222_026268.html",
-      "description": "◆2026年12月11日に施行された早期事業再生法は、経済的に窮境に陥るおそれのある事業者を対象に、指定確認調査機関の関与の下、事業価値の毀損を回避しつつ、早期の事業再生に向けた金融債権の権利変更を可能とする制度である。 ◆新制度は金融機関の役割を根本的に変えるものではなく、従来求められてきた早期かつ実効的な事業者支援の重要性を一層高めるものである。金融機関には、事業者の経営悪化の兆候を早期に把握",
-      "pubDate": "Tue, 22 Dec 2026 10:10:00 +0900",
-      "source": "大和総研 金融資本市場",
-      "category": "経済"
+      "title": "【※マスコミが報道しない事件の真相※】自衛隊の「私的訓練」を語った集団リンチ事件の真実（事件を知る田村装備開発の田村社長に緊急取材 , 虎ノ門ニュース）",
+      "link": "https://www.youtube.com/watch?v=bfT28aXhYMg",
+      "description": "",
+      "pubDate": "2026-12-28T21:38:47+00:00",
+      "source": "虎ノ門ニュース",
+      "category": "YouTube"
     },
     {
-      "title": "資金循環統計からみる家計金融資産の現状（2026年7-9月期）",
-      "link": "https://www.dir.co.jp/report/research/capital-mkt/securities/20261221_026267.html",
-      "description": "◆2026年7-9月期の「資金循環統計」によると、同年9月末時点での家計金融資産総額は2,522.2兆円（前期差＋0.0兆円）で、わずかながら前の四半期末から増加し過去最高となった。株式等（同＋6.6兆円）や投資信託（同＋0.2兆円）、債務証券（同＋2.0兆円）は増加傾向が続いた一方、現金・預金（同▲9.7兆円）は前期から減少した。なお、家計金融資産に占める有価証券（株式等・投資信託・債務証券・対",
-      "pubDate": "Mon, 21 Dec 2026 17:00:00 +0900",
-      "source": "大和総研 金融資本市場",
-      "category": "経済"
+      "title": "【虎ノ門ニュース】髙橋洋一×須田慎一郎 2026/12/25(金)",
+      "link": "https://www.youtube.com/watch?v=AqmkJEk9ExA",
+      "description": "",
+      "pubDate": "2026-12-25T13:43:13+00:00",
+      "source": "虎ノ門ニュース",
+      "category": "YouTube"
     },
     {
-      "title": "サイバーセキュリティを投資家はどう評価するか",
-      "link": "https://www.dir.co.jp/report/research/capital-mkt/esg/20261218_026265.html",
-      "description": "◆2026年は、サイバー攻撃による被害が相次ぎ、企業活動に及ぼす影響も深刻化している。サイバー攻撃は、企業にさまざまな経済的損失をもたらす。個人情報漏洩が発生した場合には、原因調査や再発防止に向けたシステム改修、被害者への補償などの費用負担が生じるほか、信用低下による顧客離れを招くおそれもある。 ◆投資家の投資判断においても、サイバーセキュリティを考慮する重要性は高まっている。英Railpenは運",
-      "pubDate": "Fri, 18 Dec 2026 16:30:00 +0900",
-      "source": "大和総研 金融資本市場",
-      "category": "経済"
+      "title": "【虎ノ門ニュース】※緊急※ 政治総括２０２６,自衛隊の私的訓練を語った集団暴行事件, 須田慎一郎×北村晴男×石橋文登 2026/12/24(木)",
+      "link": "https://www.youtube.com/watch?v=Oi3SIUONnDU",
+      "description": "",
+      "pubDate": "2026-12-25T13:42:47+00:00",
+      "source": "虎ノ門ニュース",
+      "category": "YouTube"
     },
     {
-      "title": "経営委員がGPIFの運用方針に問題提起",
-      "link": "https://www.dir.co.jp/report/research/capital-mkt/asset/20261214_026252.html",
-      "description": "◆GPIFが2026年7月に開催した経営委員会では、海外拠点の設置について、一部の委員から強い反対意見が出たほか、多くの委員が国内の日中取引時間外のリバランスに伴うコストへの問題意識を示した。 ◆GPIFはリバランスの高度化により、基本ポートフォリオに極めて近い資産構成を維持しており、既に基本ポートフォリオの資産構成比からのずれで生じる相対リスク（超過収益の要因分解における資産配分要因）は小さい。",
-      "pubDate": "Mon, 14 Dec 2026 17:00:00 +0900",
-      "source": "大和総研 金融資本市場",
-      "category": "経済"
+      "title": "【ミヤケンとオジキ】２０２６年の政治総括 , 須田慎一郎×宮崎謙介 , 国会の悪習 , 自衛隊の私的訓練における小泉防衛大臣 , 野党の存在意義（虎ノ門ニュース）",
+      "link": "https://www.youtube.com/watch?v=y7yLkkcFjwQ",
+      "description": "",
+      "pubDate": "2026-12-27T21:48:08+00:00",
+      "source": "虎ノ門ニュース",
+      "category": "YouTube"
     },
     {
-      "title": "ジェンダー・ギャップ指数の20年と日本",
-      "link": "https://www.dir.co.jp/report/research/capital-mkt/esg/20261214_026250.html",
-      "description": "◆2006年に公表が開始された世界経済フォーラムのジェンダー・ギャップ指数は、2026年に20周年を迎えた。2026年の日本の指数は0.670（完全なジェンダー平等を100％とした場合の達成度合いが67％であることを表す）であった。順位は2026年の対象国145ヵ国中117位と、世界の中で非常に低い位置にある。 ◆ジェンダー・ギャップ指数の対象国は年によって変わる。2006年から2026年まで共通",
-      "pubDate": "Mon, 14 Dec 2026 14:10:00 +0900",
-      "source": "大和総研 金融資本市場",
-      "category": "経済"
+      "title": "【緊急対談】高市政権の対中国姿勢 , 定数削減法案の達成 ,公約を守ることが難しい国会の悪習, 須田慎一郎×藤田文武（日本維新の会共同代表）",
+      "link": "https://www.youtube.com/watch?v=c6AO745wEFE",
+      "description": "",
+      "pubDate": "2026-12-26T21:17:22+00:00",
+      "source": "虎ノ門ニュース",
+      "category": "YouTube"
     },
     {
-      "title": "ふるさと納税の返礼品は市価の何割水準か",
-      "link": "https://www.dir.co.jp/report/research/policy-analysis/regionalecnmy/20261215_026256.html",
-      "description": "◆2026年10月から適用された地場産品基準の見直しにより、付加価値基準は返礼品等の価格に基づき「区域内において生じた価値」が過半であることへと明確化され、返礼品等の製造等を行う者による証明と地方自治体による公表が要件に加わった。あわせて一般販売価格も公表されることになった。算出根拠を確認していない地方自治体が多く、基準を満たすために納入価格を引き上げたと疑われる例もみられたことが背景にある。 ◆",
-      "pubDate": "Tue, 15 Dec 2026 12:55:00 +0900",
-      "source": "大和総研 政策分析",
-      "category": "経済"
+      "title": "元死刑囚･袴田巖、58年越し無罪と失われた時間　93歳姉が今も闘い続ける理由｜苦闘の末～袴田事件と再審法～",
+      "link": "https://www.youtube.com/watch?v=fpY9bFlC8cg",
+      "description": "",
+      "pubDate": "2026-12-30T10:00:41+00:00",
+      "source": "静岡朝日テレビ",
+      "category": "YouTube"
     },
     {
-      "title": "介護保険の2割負担拡大で現役世代の保険料はどれだけ抑えられるのか",
-      "link": "https://www.dir.co.jp/report/research/policy-analysis/social-securities/20261211_026248.html",
-      "description": "◆介護費用と保険料負担が増加する中、世代間・世代内の負担の公平化や現役世代の負担軽減を図る観点から、介護保険の2割負担の対象拡大が検討されている。政府は2026年度中に結論を得る方針である。 ◆政府試算を基に、2割負担の対象拡大による1人当たりの保険料抑制額の目安を算出すると、65歳以上で月額約3～12円、40～64歳の現役世代で同約4～14円となる。過去の保険料上昇ペースと比較しても、抑制効果は",
-      "pubDate": "Fri, 11 Dec 2026 14:30:00 +0900",
-      "source": "大和総研 政策分析",
-      "category": "経済"
+      "title": "男性が乗用車にはねられ、さらに後続のタクシーにもはねられる　４０代男性が死亡　静岡・掛川市",
+      "link": "https://www.youtube.com/watch?v=Bm27Io13wQE",
+      "description": "",
+      "pubDate": "2026-12-30T10:58:11+00:00",
+      "source": "静岡朝日テレビ",
+      "category": "YouTube"
     },
     {
-      "title": "社会保障の機能を損なわずに負担を軽減することは可能か？",
-      "link": "https://www.dir.co.jp/report/research/policy-analysis/social-securities/20261125_026212.html",
-      "description": "◆高市早苗政権は「骨太方針2026」にて、社会保障の機能を損なわずに負担を軽減する方針を示した。大和総研の中期マクロモデルによる経済見通しを用いた推計では、2024年度実績で18.5％の社会保障負担率は、現行法ベースでは2040年度にかけて20.2％への上昇を見込む。 ◆医療費窓口負担の原則3割化など、政府・与党が検討している給付費の適正化に向けた改革を進めれば、マクロの社会保障負担率は2040年",
-      "pubDate": "Wed, 25 Nov 2026 16:20:00 +0900",
-      "source": "大和総研 政策分析",
-      "category": "経済"
+      "title": "女子に理工系分野への興味・関心をもってもらおう！「リコチャレ」が静岡・三島市で開催",
+      "link": "https://www.youtube.com/watch?v=fQItkoeWn6E",
+      "description": "",
+      "pubDate": "2026-12-30T11:24:12+00:00",
+      "source": "静岡朝日テレビ",
+      "category": "YouTube"
     },
     {
-      "title": "法人税収の伸びはなぜ名目GDP成長率を上回るのか",
-      "link": "https://www.dir.co.jp/report/research/policy-analysis/finance/20261118_026196.html",
-      "description": "◆2023～25年度において、国の税収の伸びを名目GDP成長率で割った税収弾性値は平均1.6と試算され、政府が後年度影響試算で使用する1.2を上回る。とりわけ法人税の税収弾性値は平均3.4と高い。 ◆法人税の税収弾性値が高いのは、課税所得が名目GDPを上回って伸びているためである。海外子会社からの配当の増加のほか、資産価格の上昇に伴う株式などの売却益が課税所得を押し上げている可能性がある。 ◆「責",
-      "pubDate": "Wed, 18 Nov 2026 11:45:00 +0900",
-      "source": "大和総研 政策分析",
-      "category": "経済"
+      "title": "酒気帯び運転で乗用車とトラックに衝突　２人に重軽傷を負わせる　４０代の男を逮捕　静岡・沼津市",
+      "link": "https://www.youtube.com/watch?v=1LfNu5FOAWA",
+      "description": "",
+      "pubDate": "2026-12-30T11:29:26+00:00",
+      "source": "静岡朝日テレビ",
+      "category": "YouTube"
     },
     {
-      "title": "約束手形の急減と資金繰りへの影響",
-      "link": "https://www.dir.co.jp/report/research/policy-analysis/regionalecnmy/20261104_026177.html",
-      "description": "◆法人企業統計によれば、2025年度の支払手形残高は前年度比17.6％減の18兆5,098億円となり、1991年度に減少に転じて以降最大の減少率を記録した。卸売業・製造業・建設業がそろって2割近く減っている。2020～2024年度は残高がほぼ横ばいで、紙の手形がでんさいに置き換わる動きが中心だった。足元では、手形サイトの短縮など取引条件の見直しも重なり、支払手形そのものが減り始めている。 ◆手形の",
-      "pubDate": "Wed, 04 Nov 2026 15:45:00 +0900",
-      "source": "大和総研 政策分析",
-      "category": "経済"
+      "title": "日本の養殖革命！巨大工場＆研究現場に潜入！研究者の執念と挑戦に迫る！　ウナギ完全養殖、幻のカニ、巨大サーモン工場、トロのような極上アジ…",
+      "link": "https://www.youtube.com/watch?v=zuwxtOFPgA0",
+      "description": "",
+      "pubDate": "2026-12-29T10:00:27+00:00",
+      "source": "静岡朝日テレビ",
+      "category": "YouTube"
     },
     {
-      "title": "高市政権が注目する「社会保障負担率」の2040年度までの見通し",
-      "link": "https://www.dir.co.jp/report/research/policy-analysis/social-securities/20261028_026163.html",
-      "description": "◆高市早苗政権が2026年7月に閣議決定した「骨太方針2026」では、2027年度の社会保障負担率が2025年度と比較して上昇しないよう取り組むほか、中長期的な社会保障負担率の目標を検討するとした。社会保障負担率は、景気による国民所得の動きに左右されやすいため、単年度の状況だけで改革の効果を評価することは難しく、中長期的に負担率が安定するかどうかがより重要になる。 ◆社会保障負担率は年金・医療・介",
-      "pubDate": "Wed, 28 Oct 2026 16:20:00 +0900",
-      "source": "大和総研 政策分析",
-      "category": "経済"
+      "title": "「事故でけが人が寝転んでいる」静岡・沼津市の国道１号で乗用車２台とトラック１台が関連する事故　１人が重傷",
+      "link": "https://www.youtube.com/watch?v=mAsfSAJrAOI",
+      "description": "",
+      "pubDate": "2026-12-29T08:47:20+00:00",
+      "source": "静岡朝日テレビ",
+      "category": "YouTube"
     },
     {
-      "title": "消費から考える高齢者の窓口負担",
-      "link": "https://www.dir.co.jp/report/research/policy-analysis/social-securities/20261028_026162.html",
-      "description": "◆70歳以上の医療費の窓口負担について、現役世代の負担を抑制しつつ、年齢によらない真に公平な応能負担を実現するための見直しが進められている。今後、負担割合の区切りとなる所得基準や年齢区分について、公費負担の在り方も含めて総合的に検討される。 ◆2026年5月には、確定申告の有無にかかわらず、上場株式の配当等を後期高齢者医療制度の負担判定に反映する法改正が行われた。確定申告の有無によって生じていた、",
-      "pubDate": "Wed, 28 Oct 2026 15:45:00 +0900",
-      "source": "大和総研 政策分析",
-      "category": "経済"
+      "title": "今年も残りわずか　焼津さかなセンターが正月用の食料品を買い求めるお客さんで賑わう",
+      "link": "https://www.youtube.com/watch?v=JiK0ElYHZB0",
+      "description": "",
+      "pubDate": "2026-12-29T09:47:50+00:00",
+      "source": "静岡朝日テレビ",
+      "category": "YouTube"
     },
     {
-      "title": "イタリアISEEに学ぶ、社会保障給付の簡素な判定の仕組み",
-      "link": "https://www.dir.co.jp/report/research/policy-analysis/social-securities/20261014_026126.html",
-      "description": "◆イタリアは、所得に資産の20％を加えて世帯規模（等価尺度）で割るだけの簡素な指標であるISEE（＝（所得指標 ＋ 0.2 × 資産指標）÷ 等価尺度）を、複数の社会扶助給付に共通する判定基準として用いるISEE制度を運用している。 ◆共通基準を支えるのは、行政保有データをあらかじめ埋め込む記入済みDSU（申告書）と、納税者番号を介した所得・金融資産・不動産情報の突合である。国民の申告負担の軽減と",
-      "pubDate": "Wed, 14 Oct 2026 15:15:00 +0900",
-      "source": "大和総研 政策分析",
-      "category": "経済"
+      "title": "浜松市中央区で住宅火災相次ぐ　けが人はなし　中央区雄踏町の火事はストーブの消し忘れが原因か",
+      "link": "https://www.youtube.com/watch?v=yGBGOTZZrDg",
+      "description": "",
+      "pubDate": "2026-12-29T09:00:15+00:00",
+      "source": "静岡朝日テレビ",
+      "category": "YouTube"
     },
     {
-      "title": "ふるさと納税のポータルサイト手数料",
-      "link": "https://www.dir.co.jp/report/research/policy-analysis/regionalecnmy/20260928_026089.html",
-      "description": "◆ふるさと納税をめぐっては、募集費用の規制強化を背景に、ポータルサイト運営事業者への支払を含む委託費の見直しに動く自治体が現れている。その前提となる「事務費」の中身は必ずしも明確ではない。本稿では、総務省の現況調査結果や自治体の募集要領等を基に、寄附受付、返礼品管理、証明書発行、コールセンター、システム運営など、ふるさと納税に伴う業務を整理し、事務費の構造を分析した。 ◆団体別データを分析すると、",
-      "pubDate": "Mon, 28 Sep 2026 14:15:00 +0900",
-      "source": "大和総研 政策分析",
-      "category": "経済"
+      "title": "【高橋洋一が斬る】政界キーパーソン＆気鋭の論客！忖度なしの激論ＳＰ 財務大臣VS高橋無双 吉村代表が爆弾発言？竹田恒泰吠える 城内大臣・井林大臣・細野大臣の重大発言も！５時間超えの年末プレミアム特集",
+      "link": "https://www.youtube.com/watch?v=htjH-Xml60U",
+      "description": "",
+      "pubDate": "2026-12-28T11:25:22+00:00",
+      "source": "静岡朝日テレビ",
+      "category": "YouTube"
     },
     {
-      "title": "第3号被保険者制度見直しの財政改善効果は厚生年金保険料率0.1％pt分程度",
-      "link": "https://www.dir.co.jp/report/research/policy-analysis/social-securities/20260925_026087.html",
-      "description": "◆政府・与党は、第3号被保険者制度の見直しに向け検討を進めている。政府・与党はまだ具体的な見直し案を示していないが、本レポートでは仮に第3号被保険者制度を見直し、（元）第3号被保険者に保険料の負担を求めた場合の財政影響について検討する。 ◆第3号被保険者制度は基礎年金制度と密接に結びついており、現在は厚生年金財政が第3号被保険者に係る給付費を負担している。このため、見直しによる財政影響は、基礎年金",
-      "pubDate": "Fri, 25 Sep 2026 15:50:00 +0900",
-      "source": "大和総研 政策分析",
-      "category": "経済"
+      "title": "元日本代表や現役Ｊリーガーら豪華な講師陣を招いたサッカー教室を開催「駿河屋サッカー教室」　静岡市",
+      "link": "https://www.youtube.com/watch?v=uALUOxIx3e4",
+      "description": "",
+      "pubDate": "2026-12-29T09:48:50+00:00",
+      "source": "静岡朝日テレビ",
+      "category": "YouTube"
     },
     {
-      "title": "案じられる「平和の逆配当」",
-      "link": "https://www.dir.co.jp/report/column/20261225_012526.html",
-      "description": "政府は、新たな安全保障関連「三文書」を策定し12月18日に閣議決定した。財政の面では、防衛力の変革、安全保障基盤強化の取組を積み上げた規模が、５年間で90兆円程度、2031年度に20兆円程度に達すると見込まれている。",
-      "pubDate": "Fri, 25 Dec 2026 09:00:00 +0900",
-      "source": "大和総研 コラム",
-      "category": "経済"
+      "title": "【ライブ】本日青森県で最大震度4と1000回を超える地震が発生！生放送で解説します！（2026年12月30日）",
+      "link": "https://www.youtube.com/watch?v=liMhSRdaD_w",
+      "description": "",
+      "pubDate": "2026-12-30T12:18:48+00:00",
+      "source": "えいしゅう博士",
+      "category": "YouTube"
     },
     {
-      "title": "政策で重点分野に指定された産業でM&Aは活発化するか",
-      "link": "https://www.dir.co.jp/report/column/20261223_012525.html",
-      "description": "2027年度から5年間の防衛費総額をめぐり、財務省が防衛省の当初見積もりを大きく下回る案を示し、防衛省が企業への調達額縮小を伝えた、との報道が相次いだ。また、防衛関連企業の業界団体からの懸念の声も報じられていた。",
-      "pubDate": "Wed, 23 Dec 2026 09:00:00 +0900",
-      "source": "大和総研 コラム",
-      "category": "経済"
+      "title": "【速報!】なんと、国が核融合発電に最大１兆円の予算を検討！成功への３つのカギについて解説します！",
+      "link": "https://www.youtube.com/watch?v=T2n3YvYzUKI",
+      "description": "",
+      "pubDate": "2026-12-30T11:56:32+00:00",
+      "source": "えいしゅう博士",
+      "category": "YouTube"
     },
     {
-      "title": "上場ファミリービジネスは新たな少数株主保護策を好機と捉えるべき",
-      "link": "https://www.dir.co.jp/report/column/20261221_012523.html",
-      "description": "東京証券取引所は少数株主保護策を推し進めている。2026年7月の上場制度の見直しにより、40％以上の議決権を有する株主が存在する上場会社は、会社提案の取締役選任議案について、少数株主の賛成割合等を株主総会後遅滞なく開示することが新たに義務付けられた。",
-      "pubDate": "Mon, 21 Dec 2026 09:00:00 +0900",
-      "source": "大和総研 コラム",
-      "category": "経済"
+      "title": "【速報！】山口県の8291回の地震活動に異変現る！大地震の可能性について検討します！",
+      "link": "https://www.youtube.com/watch?v=EXqWJu8Wj4c",
+      "description": "",
+      "pubDate": "2026-12-29T08:48:21+00:00",
+      "source": "えいしゅう博士",
+      "category": "YouTube"
     },
     {
-      "title": "もう一つのサステナビリティ元年",
-      "link": "https://www.dir.co.jp/report/column/20261218_012522.html",
-      "description": "年の瀬になると、今年はどういう年だったかと振り返りたくなる。2026年はイラン戦争の勃発、日経平均株価の7万円超え、AIエージェントによる自律型攻撃の発生、世界各地での大火災、米国中間選挙での共和党の歴史的敗北等々、政治・経済・社会・環境に大きなインパクトを与える出来事が相次いだ年だった。",
-      "pubDate": "Fri, 18 Dec 2026 09:00:00 +0900",
-      "source": "大和総研 コラム",
-      "category": "経済"
+      "title": "【ライブ】巨大地震の直前に見られた現象について、生放送で解説します！（2026年12月27日）",
+      "link": "https://www.youtube.com/watch?v=rGcfD9R9IVg",
+      "description": "",
+      "pubDate": "2026-12-28T07:36:22+00:00",
+      "source": "えいしゅう博士",
+      "category": "YouTube"
     },
     {
-      "title": "AIを活用すると大規模システムの受託開発は安くできるのか？～AIでプログラムを速く書けても、開発全体の工数は同じようには減らない～",
-      "link": "https://www.dir.co.jp/report/column/20261217_012521.html",
-      "description": "AIエージェントの進化が著しい。指示を受けると、自らプログラムを書き、テストを実行し、誤りを直すなど、ここ1～2年でできることの幅は大きく広がった。 実際、従来なら数か月かかっていたシステム開発が数日で完了した、少人数で従来の数分の1の工数で開発できた、といった成功例も次々と語られている。",
-      "pubDate": "Thu, 17 Dec 2026 09:00:00 +0900",
-      "source": "大和総研 コラム",
-      "category": "経済"
+      "title": "【3702億円】南鳥島レアアース、ついに商業化の可能性がでました！政府会議の資料から計画を考察します！！",
+      "link": "https://www.youtube.com/watch?v=XE0r2M-D78I",
+      "description": "",
+      "pubDate": "2026-12-28T21:34:29+00:00",
+      "source": "えいしゅう博士",
+      "category": "YouTube"
     },
     {
-      "title": "証券取引の技術革新を祝う「紙の記念日」「電話創業の日」",
-      "link": "https://www.dir.co.jp/report/column/20261216_012520.html",
-      "description": "このコラムの掲載日、12月16日は「紙の記念日」だ。1875年のこの日、日本初の洋紙製造工場の操業が始まったことにちなむという。私が証券会社に入社した頃、株式はまだ紙だった。株主としての権利が株券という紙に乗っており、成長著しい企業では1枚1000株の株券が数千万円もの価値になることもあった。",
-      "pubDate": "Wed, 16 Dec 2026 09:00:00 +0900",
-      "source": "大和総研 コラム",
-      "category": "経済"
+      "title": "【ライブ】先ほど神奈川でM4.3 震度３の深発地震が発生！生放送で解説します！（2026年12月25日）",
+      "link": "https://www.youtube.com/watch?v=G931UUOt5F0",
+      "description": "",
+      "pubDate": "2026-12-25T08:06:39+00:00",
+      "source": "えいしゅう博士",
+      "category": "YouTube"
     },
     {
-      "title": "AI時代に求められる「探偵」の視点",
-      "link": "https://www.dir.co.jp/report/column/20261214_012518.html",
-      "description": "調査分析の仕事をしていると、生成AIの進化の速さを日々実感する。アイデアを壁打ちするだけでなく、類似する先行研究を探してURLを示したり、大量の資料を短時間で整理したり、文章のたたき台を作ったりすることもできる。",
-      "pubDate": "Mon, 14 Dec 2026 09:00:00 +0900",
-      "source": "大和総研 コラム",
-      "category": "経済"
+      "title": "【ライブ】本日、四国でM4.0の地震が発生！生放送で解説します！（2026年12月24日）",
+      "link": "https://www.youtube.com/watch?v=yLifX6MKSHw",
+      "description": "",
+      "pubDate": "2026-12-25T07:46:49+00:00",
+      "source": "えいしゅう博士",
+      "category": "YouTube"
     },
     {
-      "title": "突然発表が始まったり、中止されたりする中国の統計",
-      "link": "https://www.dir.co.jp/report/column/20261211_012519.html",
-      "description": "中国の不動産不況が泥沼化している。不動産開発投資は2025年の前年比17.2％減（以下、断りのない限り変化率は前年比、前年同期比、前年同月比）から2026年1月～10月は21.6％減へと落ち込んだ。",
-      "pubDate": "Fri, 11 Dec 2026 09:00:00 +0900",
-      "source": "大和総研 コラム",
-      "category": "経済"
+      "title": "【速報！」なんと、地球にあるはずのない物をハーバード大学が発見した可能性！わかりやすく解説します！",
+      "link": "https://www.youtube.com/watch?v=cydgb3l1_bw",
+      "description": "",
+      "pubDate": "2026-12-26T21:15:57+00:00",
+      "source": "えいしゅう博士",
+      "category": "YouTube"
     },
     {
-      "title": "歩みを止めない：同性婚をめぐる英国の経験と日本への示唆",
-      "link": "https://www.dir.co.jp/report/column/20261209_012515.html",
-      "description": "2026年11月、駐日英国大使公邸で「英国はいかに同性婚を実現したのか：英国の経験と日本の展望」と題したイベントが開催された。開会挨拶を行ったコリン・ロバートソン次期駐日英国大使は、英国における同性婚の法制化はLGBTQ＋の人々だけに恩恵をもたらすものではなく、社会全体をより豊かにするものであったことを強調した。",
-      "pubDate": "Wed, 09 Dec 2026 09:00:00 +0900",
-      "source": "大和総研 コラム",
-      "category": "経済"
+      "title": "【速報！」なんと、南海トラフでM8.5 巨大地震のエネルギーが蓄積している可能性が判明！わかりやすく解説します！",
+      "link": "https://www.youtube.com/watch?v=C8-THVulQt8",
+      "description": "",
+      "pubDate": "2026-12-29T14:26:44+00:00",
+      "source": "えいしゅう博士",
+      "category": "YouTube"
     },
     {
-      "title": "「日本で働きたい」インドの若者たち、その先にある日印の好機",
-      "link": "https://www.dir.co.jp/report/column/20261207_012516.html",
-      "description": "2026年11月15～21日、大阪商工会議所とジェトロ大阪本部が共催するインド経済・現地人材視察に参加した。デリー、南部アンドラ・プラデシュ州のヴィジャヤワダ、iPhoneの生産拠点が集積するチェンナイを訪れ、IMFや世界銀行のエコノミスト、現地企業・大学などと意見を交わした。",
-      "pubDate": "Mon, 07 Dec 2026 09:00:00 +0900",
-      "source": "大和総研 コラム",
-      "category": "経済"
-    },
-    {
-      "title": "ビットコインの信頼は揺らいだのか？",
-      "link": "https://www.dir.co.jp/report/technology/feature/20261221_026263.html",
-      "description": "何が起きたか 2026年12月3日、ビットコイン価格が急落した。この背景として市場で注目されたのが、米国家安全保障局（NSA）などによる既存の暗号技術への警告（※１）である。米政府機関は、AIの進歩による新たな発見などを踏まえ、現在広く利用されている暗号技術の一部について安全性への懸念を示し、耐量子暗号（将来の量子コンピューターによる攻撃にも耐えられるよう設計された暗号技術）への移行を加速するよう",
-      "pubDate": "Mon, 21 Dec 2026 16:00:00 +0900",
-      "source": "大和総研 テクノロジー",
-      "category": "テクノロジー"
-    },
-    {
-      "title": "能動的サイバー防御＝「反撃」なのか",
-      "link": "https://www.dir.co.jp/report/technology/feature/20261127_026213.html",
-      "description": "1 はじめに サイバー攻撃の脅威が深刻化する中、その対処に向けた新たな枠組みとして、日本では「能動的サイバー防御」が制度化された。その言葉からは、攻撃者のシステムに侵入して攻撃を阻止する、いわゆる「ハックバック」（※１）をイメージする人も少なくないだろう。しかし、能動的サイバー防御を、攻撃者への「反撃」という側面だけで捉えると、その全体像を見誤るおそれがある。 こうした仕組みが導入された背景には、",
-      "pubDate": "Fri, 27 Nov 2026 09:05:00 +0900",
-      "source": "大和総研 テクノロジー",
-      "category": "テクノロジー"
-    },
-    {
-      "title": "オンチェーン金融における「お金」のトークン化と日本で広がる“Web2.5”モデル",
-      "link": "https://www.dir.co.jp/report/technology/feature/20261116_026189.html",
-      "description": "オンチェーン金融における「お金」のトークン化 ブロックチェーンの活用領域が広がりつつある。かつてブロックチェーンといえば暗号資産の取引基盤という印象が強かったが、近年は株式や債券、不動産などの現実の資産をトークン化して取引する動きや、ブロックチェーン上で決済を完結させようとする動きが相次いでいる。こうした、資産の発行・取引・決済をブロックチェーン上で一体的に処理しようとする金融の姿は「オンチェーン",
-      "pubDate": "Mon, 16 Nov 2026 09:05:00 +0900",
-      "source": "大和総研 テクノロジー",
-      "category": "テクノロジー"
-    },
-    {
-      "title": "AIによるサイバー攻撃の嵐",
-      "link": "https://www.dir.co.jp/report/technology/feature/20261110_026178.html",
-      "description": "はじめに アンソロピック社のClaude Mythos PreviewというAIモデルが出現し、サイバーセキュリティに関する大きな騒動が起きたのは2026年4月のことだった。 そして2026年11月現在、サイバーセキュリティ深刻化の潮流はさらに大きくなっている。毎日のように多くの企業が、サイバー攻撃を受け情報漏洩被害にあったことを公表している。 4月に突如として現れた、AIの発達が深刻なサイバー被",
-      "pubDate": "Tue, 10 Nov 2026 12:00:00 +0900",
-      "source": "大和総研 テクノロジー",
-      "category": "テクノロジー"
-    },
-    {
-      "title": "トークン化預金は普及期に入るか",
-      "link": "https://www.dir.co.jp/report/technology/feature/20261105_026175.html",
-      "description": "はじめに 銀行預金としての信頼性を維持しつつ、24時間取引やあらかじめ定めた条件に応じて決済を自動実行するプログラマビリティを実現する手段として、銀行預金をデジタルトークンとして表現したトークン化預金への関心が高まっている。既に、JPモルガン・チェース、シティはトークン化預金を商用化しており、ウェルズファーゴも本年秋に法人向けサービス開始を予定している（※１）。国内においても、銀行間決済やアプリケ",
-      "pubDate": "Thu, 05 Nov 2026 09:00:00 +0900",
-      "source": "大和総研 テクノロジー",
-      "category": "テクノロジー"
-    },
-    {
-      "title": "SCS評価制度の「★」、問われるのは\"取得\"より\"維持\"",
-      "link": "https://www.dir.co.jp/report/technology/feature/20260930_026091.html",
-      "description": "はじめに 「御社のセキュリティ対策は★（星）いくつですか」——取引先からそう問われる日が、やがて来るかもしれない。経済産業省および内閣官房国家サイバー統括室が整備を進める「サプライチェーン強化に向けたセキュリティ対策評価制度（以下、SCS評価制度）」は、2026年度末頃の制度開始を予定しており、企業のセキュリティ対策状況を「★」の数で段階的に「見える化」する仕組みである（※１）。 制度開始を控え、",
-      "pubDate": "Wed, 30 Sep 2026 09:05:00 +0900",
-      "source": "大和総研 テクノロジー",
-      "category": "テクノロジー"
-    },
-    {
-      "title": "AIエージェント時代、企業はAIコストとどう向き合うべきか",
-      "link": "https://www.dir.co.jp/report/technology/feature/20260918_026067.html",
-      "description": "はじめに 生成AIの利用拡大とともに、AIサービスのコスト構造は大きく変化しつつある。特に近年は、与えられた目的や設定された権限・条件に基づき、情報収集や分析、システム操作などを実行するAIエージェントの登場により、AIが処理する情報量や計算量が急速に増加している。こうした変化に伴い、トークン（AIが文章を処理する際の単位）消費量も大幅に拡大している。AIサービス事業者にとって、こうしたトークン消",
-      "pubDate": "Fri, 18 Sep 2026 12:00:00 +0900",
-      "source": "大和総研 テクノロジー",
-      "category": "テクノロジー"
-    },
-    {
-      "title": "AIエージェントは人々の生活をどう変えていくのか（後編）",
-      "link": "https://www.dir.co.jp/report/technology/feature/20260903_026031.html",
-      "description": "はじめに 「AIエージェントは人々の生活をどう変えていくのか（前編）」（※１）では、「使う（購買）」という観点から、商品検索から比較・購入・決済・配送管理までを代行するエージェンティック・コマースと、その前提となるプロトコルの重要性を論じた。 後編では、前編で取り上げなかった「貯める・増やす・借りる（貯蓄・投資・借入）」、「備える（保険）」といったファイナンス分野に着目する。 AIエージェントとい",
-      "pubDate": "Thu, 03 Sep 2026 10:40:00 +0900",
-      "source": "大和総研 テクノロジー",
-      "category": "テクノロジー"
-    },
-    {
-      "title": "AI×ブロックチェーンが拓くエージェント経済",
-      "link": "https://www.dir.co.jp/report/technology/feature/20260824_025998.html",
-      "description": "金融業界では近年、資産のトークン化をはじめとするブロックチェーン活用が広がっています。こうした中、透明性、耐改ざん性、プログラマビリティーといった特徴を有するブロックチェーンと、AIが持つ高度な分析・自動化能力を組み合わせた「AI×ブロックチェーン」が、新たな技術領域として注目されています。本稿では、この領域が金融分野で存在感を高めている背景を整理し、AIによるトークン化資産の取引の概要、その実現",
-      "pubDate": "Mon, 24 Aug 2026 17:30:00 +0900",
-      "source": "大和総研 テクノロジー",
-      "category": "テクノロジー"
-    },
-    {
-      "title": "デジタルアイデンティティ・デジタルクレデンシャルをめぐる取組みと実装技術の論点整理（第3部／全3部）",
-      "link": "https://www.dir.co.jp/report/technology/web3/20260731_025949.html",
-      "description": "◆本レポートシリーズは、デジタルアイデンティティの導入・実装の判断を支えることを目的に、各国の取組みと実装技術の両面から論点を整理してきた。第3部では、第2部までに浮かび上がったVC実装方式（SD-JWT VC、mdoc、VCDM等）を体系的に整理・比較し、第2部で示した日本の論点を技術観点から改めて考察する。 ◆VC（Verifiable Credentials：検証可能なクレデンシャル）実装に",
-      "pubDate": "Fri, 31 Jul 2026 09:00:00 +0900",
-      "source": "大和総研 テクノロジー",
-      "category": "テクノロジー"
-    },
-    {
-      "title": "2027年度税制改正大綱解説",
-      "link": "https://www.dir.co.jp/report/research/law-research/tax/20261225_026290.html",
-      "description": "◆自由民主党・日本維新の会は2026年12月18日に2027年度税制改正大綱を決定した。参議院で少数与党の状況にあるが、消費税・支援金法が可決成立したことに鑑みると、年明けの通常国会にて大綱の内容に沿った税制改正法が成立すると見込まれる。 ◆高市政権では、飲食料品に係る消費税の減税・就業者負担軽減支援金の導入や防衛費の増額、成長投資など減税や歳出拡大を伴う政策が志向されている。中小企業関連租税特別",
-      "pubDate": "Fri, 25 Dec 2026 17:15:00 +0900",
-      "source": "大和総研 税制",
-      "category": "経済"
-    },
-    {
-      "title": "後期高齢者医療制度への金融所得の勘案が投資行動に及ぼし得る影響",
-      "link": "https://www.dir.co.jp/report/research/law-research/tax/20261117_026194.html",
-      "description": "◆2026年5月29日に成立した健康保険法等の改正法によって、確定申告しない金融所得（上場株式等の配当・利子・譲渡所得）を後期高齢者医療制度の保険料等に勘案することが決まった。第218回社会保障審議会医療保険部会において、後期高齢者医療制度における金融所得の勘案につき、2028年分所得に基づいて2029年8月から開始する方針が示された。勘案の開始後は、金融所得に対して現行の税率20.315％に加え",
-      "pubDate": "Tue, 17 Nov 2026 14:10:00 +0900",
-      "source": "大和総研 税制",
-      "category": "経済"
-    },
-    {
-      "title": "ベストオーナー税制の論点",
-      "link": "https://www.dir.co.jp/report/research/law-research/tax/20261030_026165.html",
-      "description": "◆経済産業省は2027（令和9）年度税制改正要望において、「事業ポートフォリオ転換・強化促進税制」（以下、ベストオーナー税制）の創設を求めた。一定期間内に事業等の売却と買収を行う場合に、売却益に対する法人税の課税を繰り延べる措置である。売却・買収の範囲や課税繰延べの内容、割合など、制度の詳細は明らかではなく、今後の税制改正の議論が注目される。 ◆スピンオフ（パーシャルスピンオフを含む）や会社分割と",
-      "pubDate": "Fri, 30 Oct 2026 10:50:00 +0900",
-      "source": "大和総研 税制",
-      "category": "経済"
-    },
-    {
-      "title": "マル優・NISA等の非課税制度が家計金融資産に及ぼした影響の長期分析",
-      "link": "https://www.dir.co.jp/report/research/law-research/tax/20261026_030189.html",
-      "description": "金利と物価の上昇が続く中、家計のインフレヘッジ手段の確保や国債の安定消化の観点から、家計の国債保有優遇策の導入を求める声が強まっており、金融庁等も2027年度税制改正要望に掲げた。現下の状況を踏まえて、かつてのマル優等に類似する利子所得非課税制度への期待が寄せられている。本稿では、戦後日本の家計金融所得に対する課税の歴史を振り返り、1988年3月までの非課税貯蓄制度や2014年以後のNISAが家計",
-      "pubDate": "Mon, 26 Oct 2026 09:15:00 +0900",
-      "source": "大和総研 税制",
-      "category": "経済"
-    },
-    {
-      "title": "こどもNISAをどう活用するか",
-      "link": "https://www.dir.co.jp/report/research/capital-mkt/asset/20261020_026143.html",
-      "description": "◆2027年1月よりこどもNISAが開始される。こどもNISAの制度設計で重要なポイントは、①年間投資限度額60万円・非課税保有限度額600万円、②つみたて投資枠の対象商品のみ買付可能（投資手法は定時・定額の積立投資のみ）、③払出し制限の3点だ。払出し制限には例外が設けられており、中学校に入学する年以降は教育費・生活費目的での非課税払出しが認められる。 ◆子どものうちから投資を始められることで、複",
-      "pubDate": "Tue, 20 Oct 2026 11:05:00 +0900",
-      "source": "大和総研 税制",
-      "category": "経済"
-    },
-    {
-      "title": "飲食料品消費税率引下げによる事業者への影響",
-      "link": "https://www.dir.co.jp/report/research/law-research/tax/20261014_026125.html",
-      "description": "◆政府は、2026年9月15日に「飲食料品消費税率の臨時的な引下げ及び就業者負担軽減支援金の導入に関する大綱」（以下、消費税大綱）を閣議決定した。本レポートでは消費税大綱のうち、飲食料品の消費税率の改正に伴う事業者への影響を分析した。 ◆飲食料品に係る消費税率の改正は、飲食料品の仕入や販売を行う、飲食料品小売店、農林漁業者、外食店などに特に大きな影響を及ぼす。その影響は、事業者にとってプラス・マイ",
-      "pubDate": "Wed, 14 Oct 2026 14:50:00 +0900",
-      "source": "大和総研 税制",
-      "category": "経済"
-    },
-    {
-      "title": "国債保有優遇・NISA利便性向上を要望",
-      "link": "https://www.dir.co.jp/report/research/law-research/tax/20260917_026069.html",
-      "description": "◆本レポートでは、金融庁の2027年度税制改正要望のうち、「国債に関する税制」と「NISAの利便性向上」について解説する。 ◆安定的な国債保有者層の構築や個人投資家の資産形成ニーズの観点を踏まえて、国債に関する税制の検討が要望された。ただ、具体的な内容や減収見込額等は明らかにされていない。野党の提案などを踏まえると、具体策としては国債に係る利子の非課税化や相続税での優遇などが考えられるが、いずれも",
-      "pubDate": "Thu, 17 Sep 2026 14:10:00 +0900",
-      "source": "大和総研 税制",
-      "category": "経済"
-    },
-    {
-      "title": "国税庁が非上場株式評価の方向性を公表",
-      "link": "https://www.dir.co.jp/report/research/law-research/tax/20260908_026047.html",
-      "description": "◆「取引相場のない株式の評価に関する有識者会議」において、相続・贈与における非上場株式の評価方法の見直しについて議論されている。2026年8月20日の第5回有識者会議では、国税庁が改正の方向性を公表した。 ◆現行制度では、原則として純資産価額方式・類似業種比準方式・併用方式によって評価を行う。類似業種比準方式及び併用方式は、純資産価額方式よりも評価額が相当程度低く算定されている状況にあることが問題",
-      "pubDate": "Tue, 08 Sep 2026 14:55:00 +0900",
-      "source": "大和総研 税制",
-      "category": "経済"
-    },
-    {
-      "title": "円滑な事業承継のために何をすべきか",
-      "link": "https://www.dir.co.jp/report/research/capital-mkt/securities/20260831_026026.html",
-      "description": "◆2026年6月5日、経済産業省が日本で初めてのファミリーガバナンスに関する公的指針である「ファミリーガバナンス・ガイダンス」を公表した。本稿では、ファミリーガバナンス・ガイダンスで示された内容を踏まえて、円滑な事業承継のために求められる要素を整理する。 ◆事業承継にあたっては、「株式・経営の承継」「ファミリー内の意思決定」「後継者の育成」の観点が必要になるだろう。株式には財産と経営権の2つの意義",
-      "pubDate": "Mon, 31 Aug 2026 15:30:00 +0900",
-      "source": "大和総研 税制",
-      "category": "経済"
-    },
-    {
-      "title": "「トランプ口座」始動、未来の株主多数輩出",
-      "link": "https://www.dir.co.jp/report/research/economics/usa/20260717_025920.html",
-      "description": "◆米国では、第二次トランプ政権が成立させた“One Big Beautiful Bill Act”により、子どものための税制優遇付き投資口座である「トランプ口座」が創設され、2026年7月4日から資金の拠出が可能となっている。 ◆ホワイトハウスは7月6日、トランプ大統領が大統領執務室からニューヨーク証券取引所（NYSE）とNASDAQの双方の寄り付きベルを鳴らし、トランプ口座の正式開始を記念したと",
-      "pubDate": "Fri, 17 Jul 2026 11:35:00 +0900",
-      "source": "大和総研 税制",
-      "category": "経済"
+      "title": "【ライブ】静岡県駿河湾で発生した地震について、生放送で解説します！（2026年12月21日）",
+      "link": "https://www.youtube.com/watch?v=mj0pdB3GqUg",
+      "description": "",
+      "pubDate": "2026-12-22T07:39:05+00:00",
+      "source": "えいしゅう博士",
+      "category": "YouTube"
     }
   ]
 }
